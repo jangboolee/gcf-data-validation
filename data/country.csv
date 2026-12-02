@@ -1,0 +1,156 @@
+ISO3,Country Name,Region,SIDS,LDCs,# RP,# FA,RP Financing $,FA Financing $
+AFG,Afghanistan,Asia and the Pacific,FALSE,TRUE,3,1,1599987,17198843
+ALB,Albania,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,7,5,6440206,57019384.88
+DZA,Algeria,Africa,FALSE,FALSE,2,1,3152062,43000000
+AND,Andorra,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+AGO,Angola,Africa,FALSE,TRUE,5,4,5531997,108800202.77
+ATG,Antigua and Barbuda,Latin America and the Caribbean,TRUE,FALSE,10,3,8547349.43,53941307.47
+ARG,Argentina,Latin America and the Caribbean,FALSE,FALSE,11,5,5923293,227282950.12
+ARM,Armenia,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,8,10,5934761.39,206281438.94
+AZE,Azerbaijan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,5,3,4630475,73993937
+BHS,Bahamas,Latin America and the Caribbean,TRUE,FALSE,11,7,8599693.35,93778871.06
+BHR,Bahrain,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,1,0,2320388
+BGD,Bangladesh,Asia and the Pacific,FALSE,TRUE,8,10,6120068.78,481899030.01
+BRB,Barbados,Latin America and the Caribbean,TRUE,FALSE,5,9,1417090,245272547.98
+BLZ,Belize,Latin America and the Caribbean,TRUE,FALSE,25,8,10243277.6,79108135.27
+BEN,Benin,Africa,FALSE,TRUE,13,13,7114158.39,158680885.01
+BTN,Bhutan,Asia and the Pacific,FALSE,FALSE,8,4,7262254.44,89904548
+BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,FALSE,FALSE,10,5,6627842.9,104341548.78
+BIH,Bosnia and Herzegovina,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,4,3,4702738,44573921.37
+BWA,Botswana,Africa,FALSE,FALSE,6,5,2280546,101699366.4
+BRA,Brazil,Latin America and the Caribbean,FALSE,FALSE,14,21,8562518.81,1045950448.59
+BRN,Brunei Darussalam,Asia and the Pacific,FALSE,FALSE,0,0,0,0
+BFA,Burkina Faso,Africa,FALSE,TRUE,10,16,5988156,173383885.65
+BDI,Burundi,Africa,FALSE,TRUE,6,5,4497061,54757657.98
+CPV,Cabo Verde,Africa,TRUE,FALSE,6,0,5793747,0
+KHM,Cambodia,Asia and the Pacific,FALSE,TRUE,14,12,5633291.76,357454221.66
+CMR,Cameroon,Africa,FALSE,FALSE,5,11,3768098,204544149.73
+CAF,Central African Republic (the),Africa,FALSE,TRUE,7,2,2770944,109091470
+TCD,Chad,Africa,FALSE,TRUE,12,9,5405215,126610367
+CHL,Chile,Latin America and the Caribbean,FALSE,FALSE,14,8,7818062.86,181708677
+CHN,China,Asia and the Pacific,FALSE,FALSE,0,1,0,100000000
+COL,Colombia,Latin America and the Caribbean,FALSE,FALSE,18,16,7128093.27,408634797.87
+COM,Comoros (the),Africa,TRUE,TRUE,5,5,5099665,78624236.16
+COG,Congo,Africa,FALSE,FALSE,5,1,2003324.06,28988852
+COK,Cook Islands,Asia and the Pacific,TRUE,FALSE,9,6,8765331.47,89782948.92
+CRI,Costa Rica,Latin America and the Caribbean,FALSE,FALSE,8,15,6599988.84,362793830.05
+CIV,Cote d'Ivoire,Africa,FALSE,FALSE,12,22,7274838,310095591.36
+CUB,Cuba,Latin America and the Caribbean,TRUE,FALSE,12,2,6957236.16,62134085
+PRK,Democratic People's Republic of Korea (the),Asia and the Pacific,FALSE,FALSE,1,0,752090,0
+COD,Democratic Republic of the Congo (the),Africa,FALSE,TRUE,10,11,3688739,134733265.9
+DJI,Djibouti,Africa,FALSE,TRUE,6,7,4387798.04,72549385.41
+DMA,Dominica,Latin America and the Caribbean,TRUE,FALSE,14,5,7300759.42,51205254
+DOM,Dominican Republic (the),Latin America and the Caribbean,TRUE,FALSE,10,13,7624887.99,134846510.63
+ECU,Ecuador,Latin America and the Caribbean,FALSE,FALSE,15,21,9324246.36,387061766.04
+EGY,Egypt,Africa,FALSE,FALSE,3,9,4188953,366169007.22
+SLV,El Salvador,Latin America and the Caribbean,FALSE,FALSE,11,9,6086202.01,97368306.84
+GNQ,Equatorial Guinea,Africa,FALSE,FALSE,9,0,5087680,0
+ERI,Eritrea,Africa,FALSE,TRUE,3,2,3454345,20781716.62
+SWZ,Eswatini,Africa,FALSE,FALSE,10,2,6534125.26,17461000
+ETH,Ethiopia,Africa,FALSE,TRUE,5,15,4262617,459962346.91
+FJI,Fiji,Asia and the Pacific,TRUE,FALSE,3,10,3483328,163303950.23
+GAB,Gabon,Africa,FALSE,FALSE,7,6,3286820.7,56536905.9
+GMB,Gambia,Africa,FALSE,TRUE,6,4,4088956,58332165.11
+GEO,Georgia,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,8,7,4181549.39,174156779.62
+GHA,Ghana,Africa,FALSE,FALSE,7,13,5704660,206549587.57
+GRD,Grenada,Latin America and the Caribbean,TRUE,FALSE,11,4,4652547.43,70098089.27
+GTM,Guatemala,Latin America and the Caribbean,FALSE,FALSE,13,13,5971321.7,119346359.07
+GIN,Guinea,Africa,FALSE,TRUE,10,8,6110117,66383315.08
+GNB,Guinea-Bissau,Africa,TRUE,TRUE,6,4,3862642,28031324.85
+GUY,Guyana,Latin America and the Caribbean,TRUE,FALSE,7,2,3638310.71,28637594.8
+HTI,Haiti,Latin America and the Caribbean,TRUE,TRUE,11,3,5687383.88,26439191
+HND,Honduras,Latin America and the Caribbean,FALSE,FALSE,16,7,6025568.51,70141794.12
+IND,India,Asia and the Pacific,FALSE,FALSE,6,17,5799973,1036562005.83
+IDN,Indonesia,Asia and the Pacific,FALSE,FALSE,5,23,7555002,632521045.81
+IRN,Iran (Islamic Republic of),"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,3,0,4406053,0
+IRQ,Iraq,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,5,2,5195033.4,49473682
+ISR,Israel,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+JAM,Jamaica,Latin America and the Caribbean,TRUE,FALSE,16,9,7025321,116605662.2
+JOR,Jordan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,9,10,5668827.4,457787109.37
+KAZ,Kazakhstan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,4,7,4334182,242056707.11
+KEN,Kenya,Africa,FALSE,FALSE,8,28,6307384,504721181.65
+KIR,Kiribati,Asia and the Pacific,TRUE,TRUE,2,3,1582874,54010000.12
+KWT,Kuwait,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+KGZ,Kyrgyzstan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,6,9,5339944,204581266.66
+LAO,Lao People's Democratic Republic (the),Asia and the Pacific,FALSE,TRUE,17,11,9092428.75,272174736.95
+LBN,Lebanon,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,5,2,5498891.4,4008985
+LSO,Lesotho,Africa,FALSE,TRUE,5,5,4302413,32035472.4
+LBR,Liberia,Africa,FALSE,TRUE,6,4,4438792.7,45769563.5
+LBY,Libya,Africa,FALSE,FALSE,3,0,2064790,0
+MDG,Madagascar,Africa,FALSE,TRUE,6,12,3061538.46,192806406.56
+MWI,Malawi,Africa,FALSE,TRUE,5,9,4413055,144154925.96
+MYS,Malaysia,Asia and the Pacific,FALSE,FALSE,5,3,4548328,84122850
+MDV,Maldives,Asia and the Pacific,TRUE,FALSE,5,4,7078674,77359244
+MLI,Mali,Africa,FALSE,TRUE,12,14,5201151,244342236.87
+MHL,Marshall Islands,Asia and the Pacific,TRUE,FALSE,4,7,2398080,83855051.67
+MRT,Mauritania,Africa,FALSE,TRUE,4,9,3970214,113741879.33
+MUS,Mauritius,Africa,TRUE,FALSE,8,7,4528486,90544275.54
+MEX,Mexico,Latin America and the Caribbean,FALSE,FALSE,8,14,7854961.97,263548818.98
+FSM,Micronesia (Federated States of),Asia and the Pacific,TRUE,FALSE,9,7,6841735.39,73900548.62
+MDA,Moldova,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,4,4,4274684.81,90787921.37
+MNG,Mongolia,Asia and the Pacific,FALSE,FALSE,10,14,8301225,499033008.26
+MNE,Montenegro,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,5,2,4260464,4011985
+MAR,Morocco,Africa,FALSE,FALSE,11,18,5520126.05,346736191.9
+MOZ,Mozambique,Africa,FALSE,TRUE,8,11,5839230,117098900.1
+MMR,Myanmar,Asia and the Pacific,FALSE,TRUE,7,2,2315503,4011985
+NAM,Namibia,Africa,FALSE,FALSE,7,12,5293624,212798982.82
+NRU,Naoero,Asia and the Pacific,TRUE,FALSE,4,4,3093796,54717600.12
+NPL,Nepal,Asia and the Pacific,FALSE,TRUE,7,6,5923744,156774283.74
+NIC,Nicaragua,Latin America and the Caribbean,FALSE,FALSE,12,2,4664414.2,27141400
+NER,Niger (the),Africa,FALSE,TRUE,8,12,4802833.39,152939068.87
+NGA,Nigeria,Africa,FALSE,FALSE,6,21,4863510.15,336017868.21
+NIU,Niue,Asia and the Pacific,TRUE,FALSE,4,3,1339759,34859614.92
+MKD,North Macedonia,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,6,5,5439921,47532430.37
+OMN,Oman,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,6,0,5614860.4,0
+PAK,Pakistan,Asia and the Pacific,FALSE,FALSE,9,11,6136870.44,331727118
+PLW,Palau,Asia and the Pacific,TRUE,FALSE,7,4,5314293,37795385.67
+PAN,Panama,Latin America and the Caribbean,FALSE,FALSE,11,11,7531023.62,113093362.83
+PNG,Papua New Guinea,Asia and the Pacific,TRUE,FALSE,5,5,4291757,103221356.12
+PRY,Paraguay,Latin America and the Caribbean,FALSE,FALSE,12,7,7213513,196088872.23
+PER,Peru,Latin America and the Caribbean,FALSE,FALSE,13,18,6663120.28,328466551.34
+PHL,Philippines (the),Asia and the Pacific,FALSE,FALSE,7,12,2548761,195846010.16
+QAT,Qatar,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+KOR,Republic of Korea (the),Asia and the Pacific,FALSE,FALSE,1,0,50000,0
+RWA,Rwanda,Africa,FALSE,TRUE,10,17,6929846,244494958.98
+KNA,Saint Kitts and Nevis,Latin America and the Caribbean,TRUE,FALSE,13,1,7897693.31,16000000
+LCA,Saint Lucia,Latin America and the Caribbean,TRUE,FALSE,18,3,9215878.56,39157502.2
+VCT,Saint Vincent and the Grenadines,Latin America and the Caribbean,TRUE,FALSE,9,1,6853879.67,16000000
+WSM,Samoa,Asia and the Pacific,TRUE,FALSE,2,5,1034409,70232163.31
+SMR,San Marino,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+STP,Sao Tome and Principe,Africa,TRUE,FALSE,5,2,5963284,13235000
+SAU,Saudi Arabia,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+SEN,Senegal,Africa,FALSE,TRUE,13,19,7116312.27,294413357.7
+SRB,Serbia,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,5,6,4182807,138892121.37
+SYC,Seychelles,Africa,TRUE,FALSE,7,4,4808427,34322460.53
+SLE,Sierra Leone,Africa,FALSE,TRUE,8,8,4628455,67475913.95
+SGP,Singapore,Asia and the Pacific,TRUE,FALSE,0,0,0,0
+SLB,Solomon Islands,Asia and the Pacific,TRUE,TRUE,3,4,3056753,136344094.12
+SOM,Somalia,Africa,FALSE,TRUE,3,7,4628638,181280980.47
+ZAF,South Africa,Africa,FALSE,FALSE,4,15,1721820.11,559138753.18
+SSD,South Sudan,Africa,FALSE,TRUE,2,4,600176,100362704.83
+LKA,Sri Lanka,Asia and the Pacific,FALSE,FALSE,6,5,7467632,113684230.5
+PSE,State of Palestine,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,8,1,5486368.4,26218276.95
+SDN,Sudan,Africa,FALSE,TRUE,4,3,3275952,44501830.65
+SUR,Suriname,Latin America and the Caribbean,TRUE,FALSE,8,4,4385426.85,52629818.08
+SYR,Syrian Arab Republic,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,3,1,1861082.8,25000000
+TJK,Tajikistan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,6,13,5699687,290783938.92
+TZA,Tanzania,Africa,FALSE,TRUE,4,13,4334250,362810594.32
+THA,Thailand,Asia and the Pacific,FALSE,FALSE,11,4,7469000,83746692.93
+TLS,Timor-Leste,Asia and the Pacific,TRUE,TRUE,6,4,2799300,63798526.33
+TGO,Togo,Africa,FALSE,TRUE,11,11,6895251.39,153019496.36
+TON,Tonga,Asia and the Pacific,TRUE,FALSE,12,8,6110929.9,109326661.65
+TTO,Trinidad and Tobago,Latin America and the Caribbean,TRUE,FALSE,13,4,7100554.99,37928249.4
+TUN,Tunisia,Africa,FALSE,FALSE,9,10,5608729,245547511.28
+TKM,Turkmenistan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,3,1,3046858,27500000
+TUV,Tuvalu,Asia and the Pacific,TRUE,TRUE,4,4,6144806,70869614.92
+UGA,Uganda,Africa,FALSE,TRUE,3,21,4638344,234961267.72
+ARE,United Arab Emirates,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,0,0,0,0
+URY,Uruguay,Latin America and the Caribbean,FALSE,FALSE,17,4,7863888.89,69550975.78
+UZB,Uzbekistan,"Eastern Europe, Central Asia, and the Middle East",FALSE,FALSE,2,12,2225319,277698155.51
+VUT,Vanuatu,Asia and the Pacific,TRUE,FALSE,10,8,6718814,134292986.74
+VAT,Vatican City,Non-Eligible,FALSE,FALSE,0,0,0,0
+VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean,FALSE,FALSE,2,0,3556404,0
+VNM,Viet Nam,Asia and the Pacific,FALSE,FALSE,6,9,3888530,334027567
+YEM,Yemen,"Eastern Europe, Central Asia, and the Middle East",FALSE,TRUE,6,1,5889104,24730000
+ZMB,Zambia,Africa,FALSE,TRUE,9,12,5001577,180564167.26
+ZWE,Zimbabwe,Africa,FALSE,FALSE,7,4,5017647,72432883
