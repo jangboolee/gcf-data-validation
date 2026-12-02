@@ -1,0 +1,13 @@
+id,tier,tables,description
+V01,blocking,"country, entity, project, readiness",Primary keys are unique and non-null in all tables
+V02,blocking,"country, entity, project, readiness","Financing fields are numeric, non-negative and stored at full precision"
+V03,blocking,"project, readiness",Every country in Projects.Countries and Readiness.Country resolves to an ISO3 in Countries
+V04,blocking,project,Projects.Entity exists in Entities.Entity
+V05,blocking,readiness,Approved Date parses to a valid date and is not in the future
+V06,blocking,"country, entity, readiness","Flags (SIDS, LDCs, DAE, NAP) are TRUE or FALSE"
+V07,blocking,"country, entity, project, readiness","Controlled lists (Sector, Theme, Status, Modality, ESS Category, Project Size) contain only known values"
+V08,advisory,readiness,Readiness SIDS and LDCs flags match Countries
+V09,advisory,readiness,Readiness Ref # prefix matches the activity's country
+V10,advisory,readiness,Region coding is consistent across tables
+V11,advisory,"country, entity, project, readiness",Mandatory fields such as Entities.BM are populated
+V12,advisory,"country, entity, project, readiness",Financing outliers on a log scale are flagged for review
