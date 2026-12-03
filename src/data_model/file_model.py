@@ -6,14 +6,16 @@ class FileModel:
     file_name: str
     key: str
     columns: tuple[str, ...]
-    numeric_columns: tuple[str, ...] = ()
+    count_columns: tuple[str, ...] = ()
+    financial_columns: tuple[str, ...] = ()
     bool_columns: tuple[str, ...] = ()
     expected_values: tuple[tuple[str, tuple[str, ...]], ...] = ()
 
     def __post_init__(self) -> None:
         unknown = (
             {self.key}
-            | set(self.numeric_columns)
+            | set(self.count_columns)
+            | set(self.financial_columns)
             | set(self.bool_columns)
             | {c for c, _ in self.expected_values}
         ) - set(self.columns)
