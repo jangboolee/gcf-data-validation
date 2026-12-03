@@ -1,7 +1,7 @@
 [project]
 name = "gcf-data-validation"
 version = "0.1.0"
-description = "Add your description here"
+description = "Data quality rules, reconciliations and data dictionary for the GCF portfolio exports"
 readme = "README.md"
 authors = [
     { name = "Jangboo Lee", email = "github@jangboolee.com" }
@@ -12,9 +12,10 @@ dependencies = [
     "pandas>=3.1.2",
 ]
 
-[project.scripts]
-gcf-data-validation = "gcf_data_validation:main"
+[dependency-groups]
+dev = [
+    "pycountry",
+]
 
-[build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
