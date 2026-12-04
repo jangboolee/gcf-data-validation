@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import re
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -13,9 +12,11 @@ class FileModel:
 
     Attributes:
         file_name: Name of the CSV file, for example 'readiness.csv'.
-        key: Name of the primary-key column.
+        key: Name of the primary-key column, or None for a file that has none. Declared explicitly
+            so that having no key is a decision, not an omission.
         columns: Every column, in the order of the file.
-        key_pattern: Regular expression the whole key must match (None: no format check).
+        reference: For a file without a key, the column that names a record in reports. It need not
+            be unique or present, so it never identifies a row: the row number does.
         description: What one row of the file represents; published in the data dictionary.
 
     Everything the checks need (which columns are numeric, dates, flags, ...) is derived from
@@ -23,9 +24,9 @@ class FileModel:
     """
 
     file_name: str
-    key: str
+    key: str | None
     columns: tuple[Column, ...]
-    key_pattern: str | None = None
+    reference: str | None = None
     description: str = ""
 
     def __post_init__(self) -> None:
@@ -46,22 +47,29 @@ class FileModel:
             raise ValueError(
                 f"{self.file_name}: duplicate column names: {duplicated}"
             )
-        if self.key not in names:
-            raise ValueError(
-                f"{self.file_name}: key {self.key!r} is not in columns"
-            )
-        key_column = self.get_column_by_name(self.key)
-        if key_column.kind is not Kind.TEXT or key_column.optional:
-            raise ValueError(
-                f"{self.file_name}: key {self.key!r} must be a required text column"
-            )
-        if self.key_pattern is not None:
-            try:
-                re.compile(self.key_pattern)
-            except re.error as exc:
+        if self.key is not None:
+            if self.key not in names:
                 raise ValueError(
-                    f"{self.file_name}: key_pattern is not a valid regex ({exc})"
-                ) from exc
+                    f"{self.file_name}: key {self.key!r} is not in columns"
+                )
+            key_column = self.column(self.key)
+            if key_column.kind is not Kind.TEXT or key_column.optional:
+                raise ValueError(
+                    f"{self.file_name}: key {self.key!r} must be a required text column"
+                )
+            if self.reference is not None:
+                raise ValueError(
+                    f"{self.file_name}: a file with a primary key needs no reference column"
+                )
+        elif self.reference is not None:
+            if self.reference not in names:
+                raise ValueError(
+                    f"{self.file_name}: reference {self.reference!r} is not in columns"
+                )
+            if self.column(self.reference).kind is not Kind.TEXT:
+                raise ValueError(
+                    f"{self.file_name}: reference {self.reference!r} must be a text column"
+                )
 
     @property
     def label(self) -> str:
@@ -73,10 +81,19 @@ class FileModel:
         return tuple(c.name for c in self.columns)
 
     @property
-    def key_column(self) -> Column:
-        return self.get_column_by_name(self.key)
+    def has_key(self) -> bool:
+        return self.key is not None
 
-    def get_column_by_name(self, name: str) -> Column:
+    @property
+    def key_column(self) -> Column | None:
+        return self.column(self.key) if self.key is not None else None
+
+    @property
+    def record_column(self) -> str | None:
+        """The column that names a record in reports: the key, else the reference, else none."""
+        return self.key if self.key is not None else self.reference
+
+    def column(self, name: str) -> Column:
         for c in self.columns:
             if c.name == name:
                 return c
@@ -108,6 +125,11 @@ class FileModel:
     def controlled_columns(self) -> tuple[Column, ...]:
         """Columns restricted to a closed list of values."""
         return tuple(c for c in self.columns if c.allowed_values)
+
+    @property
+    def pattern_columns(self) -> tuple[Column, ...]:
+        """Columns whose cells must match a regular expression."""
+        return tuple(c for c in self.columns if c.pattern is not None)
 
     @property
     def country_name_columns(self) -> tuple[Column, ...]:
