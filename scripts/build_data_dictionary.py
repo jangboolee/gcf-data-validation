@@ -41,8 +41,8 @@ def get_column_data_format(model: FileModel, column: Column) -> str:
         return column.date_format or ""
     if column.is_numeric:
         return "number >= 0"
-    if column.name == model.key and model.key_pattern:
-        return f"pattern {model.key_pattern}"
+    if column.pattern:
+        return f"pattern {column.pattern}"
     if column.country_names is CountryNames.SINGLE:
         return "country name"
     if column.country_names is CountryNames.MULTIPLE:
@@ -68,7 +68,11 @@ def generate_column_dictionaries(model: FileModel) -> list[dict[str, str]]:
             "column": column.name,
             "position": str(position),
             "kind": column.kind.value,
-            "key": "primary" if column.name == model.key else "",
+            "key": "primary"
+            if column.name == model.key
+            else "reference"
+            if column.name == model.reference
+            else "",
             "required": "FALSE" if column.optional else "TRUE",
             "format": get_column_data_format(model, column),
             "allowed_values": VALUE_SEPARATOR.join(column.allowed_values),
