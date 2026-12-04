@@ -42,14 +42,15 @@ REGION_ACRONYMS = (
 COUNTRY = FileModel(
     file_name="country.csv",
     key="ISO3",
-    key_pattern=r"[A-Z]{3}",
     description=(
         "One row per country, with its GCF region, SIDS and LDC flags, and the number and "
         "financing of its readiness (RP) and funded-activity (FA) records."
     ),
     columns=(
         Column(
-            "ISO3", description="ISO 3166-1 alpha-3 country code. Primary key."
+            name="ISO3",
+            description="ISO 3166-1 alpha-3 country code. Primary key.",
+            pattern=r"[A-Z]{3}",
         ),
         Column(
             "Country Name",
@@ -189,11 +190,11 @@ ENTITY = FileModel(
 PROJECT = FileModel(
     file_name="projects.csv",
     key="Ref #",
-    key_pattern=r"[A-Z]{2,3}\d{3}",
     description="One row per approved GCF project or programme (funding proposal).",
     columns=(
         Column(
-            "Ref #",
+            name="Ref #",
+            pattern=r"[A-Z]{2,3}\d{3}",
             description="Funding proposal reference, 'FP' plus a sequence number (FP005). Primary key.",
         ),
         Column(
@@ -249,12 +250,13 @@ PROJECT = FileModel(
 
 READINESS = FileModel(
     file_name="readiness.csv",
-    key="Ref #",
-    key_pattern=r"[A-Z]{3}-RS-\d{3,}",
+    key=None,
+    reference="Ref #",
     description="One row per approved readiness activity.",
     columns=(
         Column(
             "Ref #",
+            pattern=r"[A-Z]{3}-RS-\d{3,}",
             description="Readiness reference: country ISO3, '-RS-' and a sequence number "
             "(KEN-RS-001). Primary key.",
         ),
@@ -327,14 +329,15 @@ READINESS = FileModel(
 MASTER = FileModel(
     file_name="iso3166_countries.csv",
     key="ISO3",
-    key_pattern=r"[A-Z]{3}",
     description=(
         "Master list of the countries and territories of ISO 3166-1. Used to resolve country names "
         "and to tell GCF recipients, entity host countries and unaffiliated countries apart."
     ),
     columns=(
         Column(
-            "ISO3", description="ISO 3166-1 alpha-3 country code. Primary key."
+            name="ISO3",
+            description="ISO 3166-1 alpha-3 country code. Primary key.",
+            pattern=r"[A-Z]{3}",
         ),
         Column(
             "Country Name",
