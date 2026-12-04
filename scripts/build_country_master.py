@@ -3,7 +3,10 @@ from __future__ import annotations
 from collections.abc import Iterable
 from csv import DictWriter
 from datetime import date
+from importlib.metadata import version
 from pathlib import Path
+
+import pycountry
 
 from src.definitions.files import MASTER
 from src.loader import REFERENCE_DIR
@@ -81,10 +84,6 @@ def create_reference_file(file_path: Path, rows: list[dict[str, str]]) -> bool:
 
 def main() -> None:
     """Main method to execute all functions."""
-
-    from importlib.metadata import version
-
-    import pycountry
 
     # Get data for master country file
     rows = get_master_country_data(
