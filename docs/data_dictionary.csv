@@ -10,12 +10,12 @@ country,RP Financing $,8,amount,,TRUE,number >= 0,,"Readiness financing attribut
 country,FA Financing $,9,amount,,TRUE,number >= 0,,"Funded-activity financing attributed to the country, in USD. How a multi-country project is split across its countries is not documented here."
 entity,Entity,1,text,primary,TRUE,text,,Short code of the accredited entity. Primary key; Projects.Entity refers to it.
 entity,Name,2,text,,TRUE,text,,Full name of the entity.
-entity,Country,3,text,,TRUE,text,,"Country of the entity, as a country name. Resolved against the ISO 3166 country master by rule V15, not against the country table: entities can be based in countries that are not GCF recipients."
+entity,Country,3,text,,TRUE,country name,,"Country of the entity, as a country name. Resolved against the ISO 3166 country master by rule V15, not against the country table: entities can be based in countries that are not GCF recipients."
 entity,DAE,4,boolean,,TRUE,TRUE or FALSE,,TRUE if the entity is a direct access entity.
 entity,Type,5,text,,TRUE,text,Regional | National | International,Geographic scope of the entity.
 entity,Stage,6,text,,TRUE,text,AMA 1st Draft Sent | Terms and conditions accepted | Update AE Decisions | Effectiveness | Execution | Accredited,Stage of the entity in the GCF accreditation process.
-entity,BM,7,text,,TRUE,text,,Board meeting reference (B.nn) recorded against the entity in the export.
-entity,Size,8,text,,TRUE,text,"Micro | Small | Medium | Large | Medium, Small | Medium, Small, Micro","Project size category the entity is accredited for. Several categories can be listed in one cell, comma-separated."
+entity,BM,7,text,,FALSE,text,,Board meeting reference (B.nn) recorded against the entity in the export.
+entity,Size,8,text,,FALSE,text,"Micro | Small | Medium | Large | Medium, Small | Medium, Small, Micro","Project size category the entity is accredited for. Several categories can be listed in one cell, comma-separated."
 entity,Sector,9,text,,TRUE,text,Private | Public,Whether the entity is public or private.
 entity,# Approved,10,count,,TRUE,number >= 0,,Number of approved projects of the entity. Reconciled to the projects table by entity_reconciliation.
 entity,FA Financing,11,amount,,TRUE,number >= 0,,"Total funded-activity financing of the entity's approved projects, in USD. Reconciled to the projects table by entity_reconciliation."
@@ -26,22 +26,22 @@ iso3166_countries,Common Name,4,text,,FALSE,text,,"Common name, where it differs
 iso3166_countries,Source,5,text,,TRUE,text,,Where the list comes from.
 iso3166_countries,Source Version,6,text,,TRUE,text,,Version of the source the list was built from.
 iso3166_countries,Retrieved,7,date,,TRUE,%Y-%m-%d,,Date the list was built from the source.
-projects,Ref #,1,text,primary,TRUE,"pattern FP\d{3,}",,"Funding proposal reference, 'FP' plus a sequence number (FP005). Primary key."
-projects,Modality,2,text,,TRUE,text,,Approval modality: PAP or SAP.
+projects,Ref #,1,text,primary,TRUE,"pattern [A-Z]{2,3}\d{3}",,"Funding proposal reference, 'FP' plus a sequence number (FP005). Primary key."
+projects,Modality,2,text,,TRUE,text,PAP | SAP,Approval modality: PAP or SAP.
 projects,Project Name,3,text,,TRUE,text,,Title of the project or programme.
 projects,Entity,4,text,,TRUE,text,,Code of the accredited entity that submitted it. Must exist in Entities.Entity.
 projects,Countries,5,text,,TRUE,comma-separated country names,,"Countries of the project, as comma-separated country names. Each name must resolve to an ISO3 in the country table."
 projects,BM,6,text,,TRUE,text,,Board meeting (B.nn) at which the project was approved.
 projects,Sector,7,text,,TRUE,text,Private | Public,Whether the project is public or private sector.
-projects,Theme,8,text,,TRUE,text,,"Result-area theme: Adaptation, Mitigation or Cross-cutting."
-projects,Project Size,9,text,,TRUE,text,,"Project size category: Micro, Small, Medium or Large."
-projects,ESS Category,10,text,,TRUE,text,,"Environmental and social safeguards category: Category A, B or C, or Intermediation 1, 2 or 3."
+projects,Theme,8,text,,TRUE,text,Cross-cutting | Mitigation | Adaptation,"Result-area theme: Adaptation, Mitigation or Cross-cutting."
+projects,Project Size,9,text,,TRUE,text,Micro | Small | Medium | Large,"Project size category: Micro, Small, Medium or Large."
+projects,ESS Category,10,text,,TRUE,text,Category A | Category B | Category C | Intermediation 1 | Intermediation 2 | Intermediation 3,"Environmental and social safeguards category: Category A, B or C, or Intermediation 1, 2 or 3."
 projects,FA Financing,11,amount,,TRUE,number >= 0,,"GCF financing approved for the project, in USD."
-readiness,Ref #,1,text,primary,TRUE,"pattern [A-Z]{3}-RS-\d{3,}",,"Readiness reference: country ISO3, '-RS-' and a sequence number (KEN-RS-001). Primary key."
+readiness,Ref #,1,text,reference,TRUE,"pattern [A-Z]{3}-RS-\d{3,}",,"Readiness reference: country ISO3, '-RS-' and a sequence number (KEN-RS-001). Primary key."
 readiness,Activity,2,text,,TRUE,text,,Type of readiness activity.
 readiness,Project Title,3,text,,TRUE,text,,Title of the readiness activity.
 readiness,Country,4,text,,TRUE,comma-separated country names,,"Countries of the activity, as comma-separated country names: a regional activity lists several. Each name must resolve to an ISO3 in the country table."
-readiness,Delivery Partner,5,text,,TRUE,text,,"Organisation delivering the activity, as a code."
+readiness,Delivery Partner,5,text,,FALSE,text,,"Organisation delivering the activity, as a code."
 readiness,Region,6,text,,TRUE,text,"AFR | LAC | APAC | ECM | LAC, LAC | APAC, AP | AFR, AF","Region code: AFR, LAC, APAC or ECM. The malformed variants 'LAC, LAC', 'APAC, AP' and 'AFR, AF' occur in the export and are accepted. Rule V10 checks that each code maps to one region in the country table."
 readiness,SIDS,7,boolean,,TRUE,TRUE or FALSE,,TRUE if the country is a Small Island Developing State. Rule V08 compares it with the country table.
 readiness,LDCs,8,boolean,,TRUE,TRUE or FALSE,,TRUE if the country is a Least Developed Country. Rule V08 compares it with the country table.
