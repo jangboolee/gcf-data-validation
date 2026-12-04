@@ -1,12 +1,13 @@
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from datetime import datetime
 from enum import Enum
 
 
 class Kind(str, Enum):
-    """Enum subclass that defines the data type of a single column."""
+    """What a column holds. The kind decides which checks apply to it."""
 
     TEXT = "text"
     BOOLEAN = "boolean"
@@ -16,12 +17,12 @@ class Kind(str, Enum):
 
 
 class CountryNames(str, Enum):
-    """Enum subclass that defines if a text column holds country names, and if
-    the column contains single country names or multiple names."""
+    """Whether a text column holds country names that must resolve to an ISO3
+    in the country table."""
 
     NONE = "none"
-    SINGLE = "single"
-    MULTIPLE = "multiple"
+    SINGLE = "single"  # one country name per cell
+    MULTIPLE = "multiple"  # comma-separated names in one cell
 
 
 def _check_date_format(name: str, fmt: str) -> None:
@@ -50,6 +51,7 @@ class Column:
             mandatory-field rule when blank.
         country_names: For text columns holding country names, one or several per cell.
         allowed_values: The closed list of values allowed in a text column (empty: not restricted).
+        pattern: Regular expression the whole cell must match, for a text column (None: no format check).
         date_format: strptime format of a date column (required for dates, not allowed otherwise).
         description: What the column means; this is what the data dictionary publishes.
     """
@@ -59,6 +61,7 @@ class Column:
     optional: bool = False
     country_names: CountryNames = CountryNames.NONE
     allowed_values: tuple[str, ...] = ()
+    pattern: str | None = None
     date_format: str | None = None  # required when kind is DATE
     description: str = ""
 
@@ -87,18 +90,34 @@ class Column:
                 f"{self.name}: date_format applies to date columns only"
             )
         if self.kind is not Kind.TEXT and (
-            self.allowed_values or self.country_names is not CountryNames.NONE
+            self.allowed_values
+            or self.pattern
+            or self.country_names is not CountryNames.NONE
         ):
             raise ValueError(
-                f"{self.name}: allowed_values and country_names apply to text columns only"
+                f"{self.name}: allowed_values, pattern and country_names apply to text columns only"
             )
         if self.allowed_values and self.country_names is not CountryNames.NONE:
             raise ValueError(
                 f"{self.name}: a column cannot have both allowed_values and country_names"
             )
+        if self.pattern is not None:
+            if (
+                self.allowed_values
+                or self.country_names is not CountryNames.NONE
+            ):
+                raise ValueError(
+                    f"{self.name}: a column has one of expected_values, pattern and country_names"
+                )
+            try:
+                re.compile(self.pattern)
+            except re.error as exc:
+                raise ValueError(
+                    f"{self.name}: pattern is not a valid regex ({exc})"
+                ) from exc
         if len(set(self.allowed_values)) != len(self.allowed_values):
             raise ValueError(
-                f"{self.name}: allowed_values contains duplicates"
+                f"{self.name}: expected_values contains duplicates"
             )
         if self.date_format:
             _check_date_format(self.name, self.date_format)
