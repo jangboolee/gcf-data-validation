@@ -1,5 +1,3 @@
-"""Checks that compare one file with another (references, flags, codes)."""
-
 from __future__ import annotations
 
 import pandas as pd
@@ -7,64 +5,25 @@ import pandas as pd
 from src.checks.helpers import (
     Tables,
     concat,
-    country_lookup,
+    country_mentions,
     empty,
-    fold_country,
-    frame,
-    master_lookup,
-    normalize_country,
+    mentions_as_violations,
     readiness_iso,
-    record_labels,
-    sheet_rows,
-    split_countries,
     table,
     violations,
 )
-from src.data_model.column import CountryNames
 from src.definitions.files import COUNTRY, ENTITY, PROJECT, READINESS, REGISTRY
 
 
 def countries_resolve(t: Tables) -> pd.DataFrame:
-    lookup = country_lookup(t)
-    msg = "country name does not resolve to an ISO3 in the country table"
-    out = []
-    for m in REGISTRY:
-        df = table(t, m)
-        for col in m.country_name_columns:
-            if col.country_names is CountryNames.MULTIPLE:
-                rows = [
-                    (i, k, n)
-                    for i, k, cell in zip(
-                        sheet_rows(df.index),
-                        record_labels(df, m),
-                        df[col.name],
-                    )
-                    for n in split_countries(cell)
-                    if normalize_country(n) not in lookup
-                ]
-                out.append(
-                    frame(
-                        m.file_name,
-                        [i for i, _, _ in rows],
-                        [k for _, k, _ in rows],
-                        col.name,
-                        [n for _, _, n in rows],
-                        msg,
-                    )
-                )
-            else:
-                out.append(
-                    violations(
-                        df,
-                        ~df[col.name]
-                        .map(normalize_country)
-                        .isin(list(lookup)),
-                        m,
-                        col.name,
-                        msg,
-                    )
-                )
-    return concat(out)
+    """V03. Each country named in a column that declares in_country_table (Projects.Countries,
+    Readiness.Country) must resolve to a record of the country table."""
+    m = country_mentions(t, REGISTRY)
+    listed = set(table(t, COUNTRY)[COUNTRY.key].dropna())
+    bad = m[m["in_country_table"] & ~m[COUNTRY.key].isin(listed)]
+    return mentions_as_violations(
+        bad, "country name does not resolve to a record in the country table"
+    )
 
 
 def project_entity_exists(t: Tables) -> pd.DataFrame:
@@ -78,19 +37,13 @@ def project_entity_exists(t: Tables) -> pd.DataFrame:
     )
 
 
-def entity_country_in_master(t: Tables) -> pd.DataFrame:
-    """Entities.Country must be a country name the ISO 3166 master (or GCF's own spelling) resolves.
-    Blank cells are left to the mandatory-field check."""
-    e = table(t, ENTITY)
-    unresolved = e["Country"].notna() & ~e["Country"].map(fold_country).isin(
-        list(master_lookup(t))
-    )
-    return violations(
-        e,
-        unresolved,
-        ENTITY,
-        "Country",
-        "country name does not resolve to an ISO3 in the country master",
+def country_names_in_master(t: Tables) -> pd.DataFrame:
+    """V15. Each country named in any country-name column must resolve to a country in the ISO 3166
+    master (or GCF's own spelling of a country in the country table)."""
+    m = country_mentions(t, REGISTRY)
+    return mentions_as_violations(
+        m[m[COUNTRY.key].isna()],
+        "country name does not resolve to a country in the master",
     )
 
 
@@ -117,12 +70,12 @@ def flags_match_countries(t: Tables) -> pd.DataFrame:
 def ref_prefix_matches_country(t: Tables) -> pd.DataFrame:
     r = table(t, READINESS)
     iso = readiness_iso(t)
-    prefix = r[READINESS.reference].astype("string").str[:3]
+    prefix = r["Ref #"].astype("string").str[:3]
     return violations(
         r,
         iso.notna() & (prefix != iso),
         READINESS,
-        READINESS.reference,
+        "Ref #",
         "Ref # prefix does not match the ISO3 of the country",
     )
 
@@ -136,7 +89,9 @@ def region_crosswalk(t: Tables) -> pd.DataFrame:
             "region": readiness_iso(t).map(c["Region"]),
         }
     ).dropna()
-    return df.groupby(["code", "region"]).size().rename("n").reset_index()
+    return pd.DataFrame(
+        {"n": df.groupby(["code", "region"]).size()}
+    ).reset_index()
 
 
 def region_coding_consistent(t: Tables) -> pd.DataFrame:
