@@ -1,13 +1,7 @@
-"""Run all active rules and the reconciliations on a dated snapshot and write the reports.
-
-python -m src.validation_pipeline --data-dir data/raw --snapshot-date 2026-12-02
-"""
-
 from __future__ import annotations
 
-import argparse
-import sys
 from collections.abc import Iterable
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pandas as pd
@@ -17,15 +11,18 @@ from src.checks.references import region_crosswalk
 from src.country_roles import country_roles
 from src.data_model.rule import Rule
 from src.definitions.rules import RULES
-from src.loader import REFERENCE_DIR, load_tables
+from src.loader import load_tables
 from src.reconcile import (
     country_reconciliation,
     entity_reconciliation,
     readiness_reconciliation,
 )
 
+OUT_DIR = Path(".") / "reports"
+TODAY_DT = datetime.now(UTC).date().isoformat()
 
-def run_all(
+
+def check_validation_rules(
     tables: Tables, rules: Iterable[Rule] = RULES
 ) -> tuple[pd.DataFrame, pd.DataFrame, bool]:
     """Run the active rules in registry order. Returns (violations, summary, halted).
@@ -62,35 +59,15 @@ def run_all(
     return violations, summary, halted
 
 
-def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument(
-        "--data-dir",
-        default="data/",
-        help="folder with the CSV files named in src/definitions/files.py",
-    )
-    ap.add_argument(
-        "--reference-dir",
-        default=REFERENCE_DIR,
-        help="folder with the reference files (country master)",
-    )
-    ap.add_argument("--out-dir", default="reports")
-    ap.add_argument(
-        "--snapshot-date",
-        required=True,
-        help="date the data was downloaded, e.g. 2026-12-02",
-    )
-    args = ap.parse_args(argv)
+def main() -> int:
 
-    out = Path(args.out_dir)
-    out.mkdir(parents=True, exist_ok=True)
-    tables = load_tables(args.data_dir, args.reference_dir)
-
-    violations, summary, halted = run_all(tables)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    tables = load_tables()
+    violations, summary, halted = check_validation_rules(tables)
     for df in (violations, summary):
-        df.insert(0, "snapshot_date", args.snapshot_date)
-    violations.to_csv(out / "violations.csv", index=False)
-    summary.to_csv(out / "rule_summary.csv", index=False)
+        df.insert(0, "snapshot_date", TODAY_DT)
+    violations.to_csv(OUT_DIR / "violations.csv", index=False)
+    summary.to_csv(OUT_DIR / "rule_summary.csv", index=False)
     print(
         summary.drop(columns=["snapshot_date", "files"]).to_string(index=False)
     )
@@ -102,21 +79,22 @@ def main(argv=None) -> int:
         return 1
 
     entity_reconciliation(tables).to_csv(
-        out / "reconciliation_entities.csv", index=False
+        OUT_DIR / "reconciliation_entities.csv", index=False
     )
     country_reconciliation(tables).to_csv(
-        out / "reconciliation_countries.csv", index=False
+        OUT_DIR / "reconciliation_countries.csv", index=False
     )
     readiness_reconciliation(tables).to_csv(
-        out / "reconciliation_readiness.csv", index=False
+        OUT_DIR / "reconciliation_readiness.csv", index=False
     )
     roles = country_roles(tables)
-    roles.to_csv(out / "country_roles.csv", index=False)
+    roles.to_csv(OUT_DIR / "country_roles.csv", index=False)
     print("\nCountry roles:\n" + roles["role"].value_counts().to_string())
-    region_crosswalk(tables).to_csv(out / "region_crosswalk.csv", index=False)
-    print(f"\nReports written to {out.resolve()}")
-    return 0
+    region_crosswalk(tables).to_csv(
+        OUT_DIR / "region_crosswalk.csv", index=False
+    )
+    print(f"\nReports written to {OUT_DIR.resolve()}")
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
