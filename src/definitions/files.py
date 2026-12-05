@@ -188,7 +188,7 @@ ENTITY = FileModel(
 )
 
 PROJECT = FileModel(
-    file_name="projects.csv",
+    file_name="project.csv",
     key="Ref #",
     description="One row per approved GCF project or programme (funding proposal).",
     columns=(
