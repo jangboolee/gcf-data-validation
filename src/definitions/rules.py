@@ -44,7 +44,7 @@ RULES: tuple[Rule, ...] = (
         "V03",
         Tier.BLOCKING,
         (PROJECT, READINESS),
-        "Every country in Projects.Countries and Readiness.Country resolves to an ISO3 in Countries",
+        "Every country in Project.Countries and Readiness.Country resolves to a record in the country table",
         references.countries_resolve,
     ),
     Rule(
@@ -114,8 +114,8 @@ RULES: tuple[Rule, ...] = (
         "V15",
         Tier.ADVISORY,
         (ENTITY,),
-        "Entities.Country resolves to an ISO3 in the ISO 3166 country master",
-        references.entity_country_in_master,
+        "Every country name, in every country-name column, resolves to a country in the ISO 3166 master",
+        references.country_names_in_master,
         source="reference/iso3166_countries.csv",
     ),
     Rule(
