@@ -256,9 +256,8 @@ READINESS = FileModel(
     columns=(
         Column(
             "Ref #",
-            pattern=r"[A-Z]{3}-RS-\d{3,}",
             description="Readiness reference: country ISO3, '-RS-' and a sequence number "
-            "(KEN-RS-001). Primary key.",
+            "(KEN-RS-001).",
         ),
         Column("Activity", description="Type of readiness activity."),
         Column(
