@@ -125,6 +125,7 @@ ENTITY = FileModel(
             "country master by rule V15, not against the country table: entities can be "
             "based in countries that are not GCF recipients.",
             country_names=SINGLE,
+            in_country_table=False,
         ),
         Column(
             "DAE",
@@ -214,6 +215,7 @@ PROJECT = FileModel(
             country_names=MULTIPLE,
             description="Countries of the project, as comma-separated country names. Each name "
             "must resolve to an ISO3 in the country table.",
+            in_country_table=True,
         ),
         Column(
             "BM",
@@ -273,6 +275,7 @@ READINESS = FileModel(
             description="Countries of the activity, as comma-separated country names: a regional "
             "activity lists several. Each name must resolve to an ISO3 in the country "
             "table.",
+            in_country_table=True,
         ),
         Column(
             "Delivery Partner",
