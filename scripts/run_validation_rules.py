@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterable
-from datetime import UTC, datetime
+from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -19,7 +19,7 @@ from src.reconcile import (
 )
 
 OUT_DIR = Path(".") / "reports"
-TODAY_DT = datetime.now(UTC).date().isoformat()
+TODAY_DT = date.today().isoformat()
 
 
 def check_validation_rules(
