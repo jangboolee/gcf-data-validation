@@ -1,0 +1,476 @@
+snapshot_date,rule_id,tier,table,row,key,field,value,message
+2026-12-05,V03,blocking,entity.csv,2,ACTED,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,3,Acumen,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,4,ADA_Austria,Country,Austria,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,10,AFD,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,29,BNP_Paribas,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,35,CACIB,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,37,CAMCO,Country,United Kingdom,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,38,CARE USA,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,43,CDP,Country,Italy,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,46,CFM,Country,Netherlands (the),country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,47,CGIAR,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,48,CI,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,53,COFIDES,Country,Spain,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,55,CRS_USCCB,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,65,DeutscheBank,Country,Germany,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,70,EBRD,Country,United Kingdom,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,74,EIB,Country,Luxembourg,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,78,Enabel,Country,Belgium,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,80,FAO,Country,Italy,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,87,FMO,Country,Netherlands (the),country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,96,GIZ,Country,Germany,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,97,Helvetas,Country,Switzerland,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,98,HSBC,Country,United Kingdom,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,99,IDB,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,100,IDB_Invest,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,105,IFAD,Country,Italy,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,106,IFC,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,110,IOM,Country,Switzerland,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,112,ITTO,Country,Japan,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,113,IUCN,Country,Switzerland,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,114,JICA,Country,Japan,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,126,LuxDev,Country,Luxembourg,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,127,MAAML,Country,Australia,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,131,Meridiam,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,138,MUFG_Bank,Country,Japan,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,143,NEFCO,Country,Finland,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,153,PCA,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,154,PeopleInNeed,Country,Czech Republic (the),country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,155,PIA,Country,Australia,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,158,PROPARCO,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,161,responsAbility,Country,Switzerland,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,163,SCA,Country,Australia,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,164,SCB,Country,United Kingdom,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,168,SMBC,Country,Japan,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,169,SPC,Country,New Caledonia,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,174,TenureFacility,Country,Sweden,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,175,Terra Global,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,176,TNC,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,177,Triple Jump,Country,Netherlands (the),country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,179,UNDP,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,181,UNESCO,Country,France,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,183,UNICEF,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,184,UNIDO,Country,Austria,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,186,WFP,Country,Italy,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,187,WHO,Country,Switzerland,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,188,WorldBank,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,189,WVA,Country,Australia,country name does not resolve to an ISO3 in the country table
+2026-12-05,V03,blocking,entity.csv,190,WWF,Country,United States,country name does not resolve to an ISO3 in the country table
+2026-12-05,V04,blocking,project.csv,68,FP263,Entity,Mirova,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,71,FP293,Entity,Clarmondial,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,72,FP302,Entity,EcoEnterprises,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,74,FP296,Entity,Navis,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,75,FP301,Entity,SIM,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,76,FP285,Entity,GEF LatAm,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,77,FP287,Entity,Novastar,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,79,FP286,Entity,Mandala,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,81,FP328,Entity,FiM,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,82,FP297,Entity,CC GSH,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,83,FP319,Entity,Enyorra,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,84,FP327,Entity,eB Capital,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,94,FP041,Entity,KfW,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,111,FP004,Entity,KfW,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,213,FP122,Entity,KfW,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,349,FP257,Entity,AGRA,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,352,SAP045,Entity,OAF,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,370,SAP067,Entity,MoFNP_ZMB,entity is not in the entity table
+2026-12-05,V04,blocking,project.csv,372,FP311,Entity,MINEPAT,entity is not in the entity table
+2026-12-05,V09,advisory,readiness.csv,7,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,8,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,9,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,10,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,11,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,12,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,17,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,23,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,38,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,39,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,40,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,41,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,42,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,46,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,52,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,63,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,70,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,92,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,93,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,94,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,97,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,115,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,116,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,117,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,124,MLY-RS-001,Ref #,MLY-RS-001,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,130,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,132,ESS Gender Roster,Ref #,ESS Gender Roster,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,137,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,183,PWC,Ref #,PWC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,184,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,199,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,200,ESS Gender roster,Ref #,ESS Gender roster,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,207,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,212,MLY-RS-002,Ref #,MLY-RS-002,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,243,ESS Gender Roster,Ref #,ESS Gender Roster,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,247,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,248,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,250,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,256,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,257,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,296,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,409,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,410,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,452,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,453,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,461,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,489,MLY-RS-003,Ref #,MLY-RS-003,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,509,ESSG Pre-accreditation support (roster firms),Ref #,ESSG Pre-accreditation support (roster firms),Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,522,ESSG Pre-accreditation support (roster firms),Ref #,ESSG Pre-accreditation support (roster firms),Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,593,DAE-RS-001,Ref #,DAE-RS-001,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,626,DAE-RS-002,Ref #,DAE-RS-002,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,630,DAE-RS-003,Ref #,DAE-RS-003,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,649,DAE-RS-004,Ref #,DAE-RS-004,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,652,DAE-RS-006,Ref #,DAE-RS-006,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,653,DAE-RS-005,Ref #,DAE-RS-005,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,673,DAE-RS-007,Ref #,DAE-RS-007,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,702,DAE-RS-010,Ref #,DAE-RS-010,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,703,DAE-RS-009,Ref #,DAE-RS-009,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,707,DAE-RS-011,Ref #,DAE-RS-011,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,719,DAE-RS-013,Ref #,DAE-RS-013,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,720,DAE-RS-012,Ref #,DAE-RS-012,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,741,DAE-RS-014,Ref #,DAE-RS-014,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,761,DAE-RS-015,Ref #,DAE-RS-015,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V09,advisory,readiness.csv,799,MLY-RS-004,Ref #,MLY-RS-004,Ref # prefix does not match the ISO3 of the country
+2026-12-05,V11,advisory,readiness.csv,49,,Ref #,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,590,,Ref #,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,386,LAC-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,389,BGD-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,390,ALB-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,393,DMA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,395,DMA-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,397,LAO-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,398,PAN-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,399,MUL-RS-001,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,401,LBN-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,402,NIC-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,403,ARG-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,404,COL-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,406,SRB-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,407,BOL-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,408,LAC-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,411,JOR-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,416,LCA-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,417,BLZ-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,418,ECU-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,419,LAC-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,420,SUR-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,421,LAC-RS-011,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,422,KHM-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,423,AGO-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,425,BHS-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,426,CUB-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,427,PSE-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,428,KNA-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,430,GUY-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,435,HTI-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,436,BRA-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,437,ARG-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,438,LAC-RS-012,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,439,TTO-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,440,TGO-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,441,LAC-RS-014,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,442,LAC-RS-015,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,443,LAC-RS-013,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,444,TTO-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,445,MMR-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,446,CIV-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,447,URY-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,449,LAC-RS-016,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,454,AFG-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,455,TON-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,456,IRQ-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,457,KHM-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,458,KGZ-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,459,PNG-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,463,GEO-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,464,CHL-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,467,TUN-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,468,NER-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,471,PRY-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,472,LSO-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,474,ETH-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,475,COK-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,477,GNQ-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,478,BWA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,479,PHL-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,480,VUT-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,481,MAR-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,482,PLW-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,483,VCT-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,488,HND-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,489,MLY-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,490,LBR-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,491,ZAF-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,492,NPL-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,495,LCA-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,496,ATG-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,498,COD-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,502,KHM-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,503,SWZ-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,506,LKA-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,507,PAK-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,508,OMN-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,510,SOM-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,511,LBY-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,514,GHA-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,516,SWZ-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,517,LAO-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,518,TJK-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,519,STP-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,520,VNM-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,521,BEN-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,523,BRA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,524,BFA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,525,CAF-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,526,APA-RS-001,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,527,YEM-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,528,APA-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,529,MUL-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,530,BHS-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,531,LAC-RS-017,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,532,GIN-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,533,MHL-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,534,BRB-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,535,TUV-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,536,KHM-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,537,CIV-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,538,LAO-RS-011,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,539,THA-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,540,CIV-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,541,TON-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,542,MAR-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,543,MNG-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,544,COD-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,545,TON-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,546,MEX-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,547,NIU-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,548,LSO-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,549,NAM-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,550,BEN-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,551,HTI-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,552,BLZ-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,553,COK-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,554,JOR-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,555,MDV-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,556,MHL-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,557,AZE-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,560,SUR-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,561,MAR-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,562,PNG-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,563,ALB-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,564,VCT-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,565,KNA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,566,BLZ-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,567,NIC-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,568,AFR-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,570,BDI-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,571,KAZ-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,572,MKD-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,573,ZWE-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,574,MWI-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,575,URY-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,576,MWI-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,577,ECU-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,578,GTM-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,579,ECU-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,580,BTN-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,583,BDI-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,584,BRA-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,585,TGO-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,586,URY-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,587,ARG-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,589,NRU-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,592,THA-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,593,DAE-RS-001,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,594,OMN-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,596,FJI-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,598,GTM-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,599,ALB-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,600,COL-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,601,FSM-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,603,APA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,604,JAM-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,605,DOM-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,606,APA-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,607,CRI-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,608,PAN-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,609,LBR-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,610,CUB-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,612,IDN-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,614,LAO-RS-013,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,617,BRA-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,618,CUB-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,619,NER-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,621,MUS-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,623,COM-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,624,DMA-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,625,CHL-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,626,DAE-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,629,BGD-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,630,DAE-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,631,JOR-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,633,BLZ-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,635,RWA-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,637,IND-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,638,BHS-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,640,NIC-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,641,ECU-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,642,PRY-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,643,PSE-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,644,LKA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,649,DAE-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,650,MEX-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,651,MLI-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,652,DAE-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,655,LAC-RS-018,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,656,LAC-RS-019,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,657,LAC-RS-020,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,658,KNA-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,661,VUT-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,662,URY-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,663,LCA-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,665,ECU-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,667,JAM-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,668,LAO-RS-015,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,669,NPL-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,670,APA-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,671,BRA-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,672,PSE-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,673,DAE-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,674,SLV-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,675,GRD-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,676,COL-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,678,VUT-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,680,TLS-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,681,PER-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,682,TON-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,683,KGZ-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,685,BFA-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,686,AFR-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,687,AFR-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,688,VEN-RS-001,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,689,AFR-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,692,SYR-RS-003,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,696,NER-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,701,PLW-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,702,DAE-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,703,DAE-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,704,MNG-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,709,IND-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,712,COK-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,713,COL-RS-011,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,721,CHL-RS-011,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,723,PRY-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,724,BLZ-RS-012,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,727,CUB-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,728,BEN-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,730,TUV-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,731,CHL-RS-012,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,732,COL-RS-012,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,738,PER-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,740,BOL-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,743,ECU-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,744,BOL-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,745,KNA-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,747,URY-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,748,KHM-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,751,VCT-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,754,PER-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,755,LCA-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,756,ECU-RS-011,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,757,CRI-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,758,TON-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,761,DAE-RS-015,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,762,BLZ-RS-013,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,763,PAN-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,767,LAC-RS-021,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,768,PRY-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,769,SLV-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,770,COL-RS-013,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,771,TLS-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,772,BRA-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,773,ARG-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,776,WSM-RS-001,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,777,BHS-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,778,KIR-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,782,GTM-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,784,NIC-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,795,DMA-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,797,VNM-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,803,BRA-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,805,PER-RS-009,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,807,NRU-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,810,AZE-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,811,CUB-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,813,THA-RS-010,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,816,KGZ-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,820,CHL-RS-013,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,821,BLZ-RS-014,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,822,PRY-RS-008,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,823,MKD-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,824,ALB-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,825,ECU-RS-012,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,827,BIH-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,829,GUY-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,833,BOL-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,834,TJK-RS-006,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,835,SLB-RS-002,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,837,MNE-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,839,ARM-RS-007,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,840,MDA-RS-004,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,841,SLV-RS-005,Activity,,required field is empty
+2026-12-05,V11,advisory,readiness.csv,677,DAE-RS-008,Country,,required field is empty
+2026-12-05,V12,advisory,project.csv,200,SAP003,FA Financing,2320388,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,14,BRB,RP Financing $,1417090,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,39,PRK,RP Financing $,752090,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,102,NIU,RP Financing $,1339759,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,113,KOR,RP Financing $,50000,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,118,WSM,RP Financing $,1034409,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,130,SSD,RP Financing $,600176,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,country.csv,12,BHR,FA Financing $,2320388,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,20,SLV-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,30,PHL-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,35,KEN-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,37,SWZ-RS-001,Financing,968.26,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,54,MUS-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,72,BRB-RS-001,Financing,56,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,85,CHL-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,93,PwC,Financing,32998.88,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,94,PwC,Financing,34573.32,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,115,PwC,Financing,30209,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,116,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,117,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,120,ARG-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,132,ESS Gender Roster,Financing,24608,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,137,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,161,KNA-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,183,PWC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,213,YEM-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,257,PwC,Financing,34409,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,345,HND-RS-005,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,370,MMR-RS-005,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,409,PwC,Financing,27915,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,410,PwC,Financing,34409,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,429,SLE-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,445,MMR-RS-007,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,452,PwC,Financing,33307,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,461,PwC,Financing,33415,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,489,MLY-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,520,VNM-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,557,AZE-RS-004,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-05,V12,advisory,readiness.csv,710,AFR-RS-007,Financing,27834.59,outlier on log scale (robust z > 3.5); review
+2026-12-05,V16,advisory,readiness.csv,8,PwC,(row),,row is identical to another row in every column
+2026-12-05,V16,advisory,readiness.csv,10,PwC,(row),,row is identical to another row in every column
+2026-12-05,V16,advisory,readiness.csv,11,PwC,(row),,row is identical to another row in every column
+2026-12-05,V16,advisory,readiness.csv,12,PwC,(row),,row is identical to another row in every column
+2026-12-05,V16,advisory,readiness.csv,39,PwC,(row),,row is identical to another row in every column
+2026-12-05,V16,advisory,readiness.csv,40,PwC,(row),,row is identical to another row in every column

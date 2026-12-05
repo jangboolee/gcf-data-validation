@@ -1,0 +1,211 @@
+Entity,entities_n,entities_fa,projects_n,projects_fa,found_in,count_diff,fa_diff,count_match,fa_within_tolerance
+ACTED,2.0,50000000.0,2.0,50000000.0,both,0.0,0.0,True,True
+ADA_Austria,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+ADA_Morocco,1.0,39292600.0,1.0,39292600.0,both,0.0,0.0,True,True
+ADB,18.0,1946401020.0,17.0,1937401020.0,both,1.0,9000000.0,False,True
+ADPC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+AEPC,1.0,21128224.0,1.0,21128224.0,both,0.0,0.0,True,True
+AFC,3.0,627029793.46,2.0,527029793.46,both,1.0,100000000.00000006,False,False
+AFD,8.0,786481353.48,8.0,786481353.48,both,0.0,0.0,True,True
+AFoCO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+AGRA,0.0,0.0,1.0,75623754.0,projects only,-1.0,-75623754.0,False,False
+AIIB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+APIA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+ARIS,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+AWB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Acumen,7.0,260500000.0,7.0,260500000.0,both,0.0,0.0,True,True
+AfDB,12.0,830723191.09,10.0,761059251.0799999,both,2.0,69663940.01000011,False,False
+ArmSwissBank,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BANOBRAS,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BCI,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BCP,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BDE_Ecuador,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BDP-S.A.M.,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BIDV,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BNDA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BNDES,1.0,250000000.0,1.0,250000000.0,both,0.0,0.0,True,True
+BNI,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BNP_Paribas,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BOAD,6.0,286990681.82,6.0,286990681.82,both,0.0,0.0,True,True
+BRD,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BTFEC,1.0,10000000.0,1.0,10000000.0,both,0.0,0.0,True,True
+Banco Promerica CR,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Bancoldex,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+BoB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CABEI,4.0,453894029.0,3.0,389800000.0,both,1.0,64094029.0,False,False
+CACIB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CAF,6.0,412699075.95,5.0,354170928.95,both,1.0,58528147.0,False,False
+CAMCO,1.0,50000000.0,1.0,50000000.0,both,0.0,0.0,True,True
+CARE USA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CC GSH,0.0,0.0,1.0,37500000.0,projects only,-1.0,-37500000.0,False,False
+CCCCC,5.0,158560103.29,5.0,158560103.29,both,0.0,0.0,True,True
+CDB,3.0,100905175.0,3.0,100905175.0,both,0.0,0.0,True,True
+CDF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CDG_Capital,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CDP,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CE,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CEF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CFM,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CGIAR,1.0,40000000.0,1.0,40000000.0,both,0.0,0.0,True,True
+CI,6.0,267022371.0,6.0,267022371.0,both,0.0,0.0,True,True
+CIFI,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CIIP,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CND,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+COFIDE,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+COFIDES,1.0,36270240.01,1.0,36270240.01,both,0.0,0.0,True,True
+CRDB,1.0,100000000.0,1.0,100000000.0,both,0.0,0.0,True,True
+CRS_USCCB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+CSE,2.0,17617588.42,2.0,17617588.42,both,0.0,0.0,True,True
+CVDB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Clarmondial,0.0,0.0,1.0,56000000.0,projects only,-1.0,-56000000.0,False,False
+DBJ,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DBK,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DBN_Namibia,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DBN_Nigeria,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DBP,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DBSA,5.0,542832000.0,4.0,530610000.0,both,1.0,12222000.0,False,False
+DBZ,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DFC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DFCCBank,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+DOE_ATG,2.0,52706595.0,2.0,52706595.0,both,0.0,0.0,True,True
+DeutscheBank,2.0,130000000.0,2.0,130000000.0,both,0.0,0.0,True,True
+EBID ,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+EBRD,9.0,1439310626.1,9.0,1439310626.1,both,0.0,0.0,True,True
+EFF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+EGH Plc,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+EIB,2.0,486160000.08,1.0,221160000.08,both,1.0,264999999.99999997,False,False
+EIF,4.0,37704000.0,4.0,37704000.0,both,0.0,0.0,True,True
+EMA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+EPIU,2.0,18993832.0,2.0,18993832.0,both,0.0,0.0,True,True
+EcoEnterprises,0.0,0.0,1.0,34000000.0,projects only,-1.0,-34000000.0,False,False
+Ecobank,1.0,16197530.0,1.0,16197530.0,both,0.0,0.0,True,True
+Eldik_Bank_OJSC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Enabel,1.0,41373942.7,1.0,41373942.7,both,0.0,0.0,True,True
+Enyorra,0.0,0.0,1.0,15000000.0,projects only,-1.0,-15000000.0,False,False
+FAO,33.0,1285855865.0,33.0,1285855865.0,both,0.0,0.0,True,True
+FDB,1.0,2600000.0,0.0,0.0,entities only,1.0,2600000.0,False,False
+FECO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FIE,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FIRCA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FMCN,2.0,34000000.0,2.0,34000000.0,both,0.0,0.0,True,True
+FMO,4.0,522183333.0,4.0,522183333.0,both,0.0,0.0,True,True
+FNEC,2.0,17987720.0,2.0,17987720.0,both,0.0,0.0,True,True
+FSMDB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FYNSA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FiM,0.0,0.0,1.0,187000000.0,projects only,-1.0,-187000000.0,False,False
+Findeter,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FondoAccion,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Funbio,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+FundacionAvina,1.0,9388923.0,1.0,9388923.0,both,0.0,0.0,True,True
+GEDF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+GEF LatAm,0.0,0.0,1.0,70000000.0,projects only,-1.0,-70000000.0,False,False
+GIIF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+GIZ,14.0,624322874.85,14.0,624322874.85,both,0.0,0.0,True,True
+HSBC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Helvetas,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IDB,12.0,1148852791.0,10.0,993852791.0,both,2.0,155000000.0,False,False
+IDBZ,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IDB_Invest,1.0,118975948.0,1.0,118975948.0,both,0.0,0.0,True,True
+IDCOL,1.0,256480000.0,1.0,256480000.0,both,0.0,0.0,True,True
+IDFCBank,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IEISPL,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IFAD,13.0,777567019.04,13.0,777567019.04,both,0.0,0.0,True,True
+IFC,5.0,684000000.0,5.0,684000000.0,both,0.0,0.0,True,True
+IICA,2.0,46511792.0,2.0,46511792.0,both,0.0,0.0,True,True
+IOC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IOM,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+ITTO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IUCN,7.0,194391187.0,7.0,194391187.0,both,0.0,0.0,True,True
+InfraCredit,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+IsDB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+JICA,4.0,168494495.0,4.0,168494495.0,both,0.0,0.0,True,True
+JRF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+JSBank,1.0,10000000.0,1.0,10000000.0,both,0.0,0.0,True,True
+JSCTBC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+JSIF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+KCB,1.0,43643200.0,1.0,43643200.0,both,0.0,0.0,True,True
+KDB,3.0,264430050.0,3.0,264430050.0,both,0.0,0.0,True,True
+KOICA,1.0,25000000.0,1.0,25000000.0,both,0.0,0.0,True,True
+Karandaaz,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Kemitraan,1.0,9310960.0,1.0,9310960.0,both,0.0,0.0,True,True
+KfW,0.0,0.0,3.0,186739660.05,projects only,-3.0,-186739660.05,False,False
+LBA,1.0,25903365.01,1.0,25903365.01,both,0.0,0.0,True,True
+Landbank,1.0,9999042.27,1.0,9999042.27,both,0.0,0.0,True,True
+LuxDev,1.0,8650000.0,1.0,8650000.0,both,0.0,0.0,True,True
+MAAML,1.0,200000000.0,1.0,200000000.0,both,0.0,0.0,True,True
+MASEN,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+MCT,2.0,17479625.0,2.0,17479625.0,both,0.0,0.0,True,True
+MDLF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+MFC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+MFEM_COK,2.0,52494884.0,2.0,52494884.0,both,0.0,0.0,True,True
+MFEM_VUT,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+MFLC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+MINEPAT,0.0,0.0,1.0,96204600.03,projects only,-1.0,-96204600.03,False,False
+MOE_Rwanda,3.0,99846649.0,3.0,99846649.0,both,0.0,0.0,True,True
+MOF_ETH,3.0,114994486.01,3.0,114994486.01,both,0.0,0.0,True,True
+MUFG_Bank,4.0,221597322.0,4.0,221597322.0,both,0.0,0.0,True,True
+MWE_UGA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Mandala,0.0,0.0,1.0,36000000.0,projects only,-1.0,-36000000.0,False,False
+Meridiam,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Mirova,0.0,0.0,1.0,82935000.03,projects only,-1.0,-82935000.03,False,False
+MoFNP_ZMB,0.0,0.0,1.0,25000000.0,projects only,-1.0,-25000000.0,False,False
+NABARD,3.0,154357000.0,2.0,134357000.0,both,1.0,20000000.0,False,False
+NCDD,1.0,9783456.0,1.0,9783456.0,both,0.0,0.0,True,True
+NEFCO,1.0,9900000.0,0.0,0.0,entities only,1.0,9900000.0,False,False
+NEMA,1.0,9526603.26,1.0,9526603.26,both,0.0,0.0,True,True
+NEMC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+NIMB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+NRSP,1.0,25000000.0,1.0,25000000.0,both,0.0,0.0,True,True
+NSIA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+NTNC,1.0,8509500.0,1.0,8509500.0,both,0.0,0.0,True,True
+Nafin,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Navis,0.0,0.0,1.0,60000000.0,projects only,-1.0,-60000000.0,False,False
+Novastar,0.0,0.0,1.0,35000000.0,projects only,-1.0,-35000000.0,False,False
+OAF,0.0,0.0,1.0,25000000.0,projects only,-1.0,-25000000.0,False,False
+OECS,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+OSS,2.0,19423832.0,2.0,19423832.0,both,0.0,0.0,True,True
+PACT,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+PCA,4.0,336822659.0,4.0,336822659.0,both,0.0,0.0,True,True
+PIA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+PKSF,3.0,76840530.0,3.0,76840530.0,both,0.0,0.0,True,True
+PROPARCO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+PTIIF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+PTSMI,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+PeopleInNeed,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Profonanpe,2.0,15212400.0,2.0,15212400.0,both,0.0,0.0,True,True
+SANBI,1.0,40104179.0,1.0,40104179.0,both,0.0,0.0,True,True
+SCA,9.0,257095258.0,9.0,257095258.0,both,0.0,0.0,True,True
+SCB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+SIDBI,3.0,265097890.0,3.0,265097890.0,both,0.0,0.0,True,True
+SIM,0.0,0.0,1.0,85000000.0,projects only,-1.0,-85000000.0,False,False
+SK Securities,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+SLDB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+SMBC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+SPC,4.0,99866341.0,4.0,99866341.0,both,0.0,0.0,True,True
+SPREP,1.0,18106905.0,1.0,18106905.0,both,0.0,0.0,True,True
+TDB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+TDBM,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+TDF,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+TNC,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+TenureFacility,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Terra Global,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+Triple Jump,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+UCAR,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+UN-Habitat,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+UNDP,41.0,1333354654.0,41.0,1333354654.0,both,0.0,0.0,True,True
+UNEP,13.0,368271309.33,13.0,368271309.33,both,0.0,0.0,True,True
+UNESCO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+UNICEF,1.0,69093470.0,1.0,69093470.0,both,0.0,0.0,True,True
+UNIDO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+VDB,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+WFP,10.0,158619320.0,10.0,158619320.0,both,0.0,0.0,True,True
+WHO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+WVA,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+WWF,5.0,208267697.0,5.0,208267697.0,both,0.0,0.0,True,True
+WorldBank,18.0,1801797592.0,17.0,1606797592.0,both,1.0,195000000.0,False,False
+XSML,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+XacBank,4.0,65304153.0,4.0,65304153.0,both,0.0,0.0,True,True
+YesBank,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+ZANACO,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True
+eB Capital,0.0,0.0,1.0,50000000.0,projects only,-1.0,-50000000.0,False,False
+responsAbility,0.0,0.0,0.0,0.0,entities only,0.0,0.0,True,True

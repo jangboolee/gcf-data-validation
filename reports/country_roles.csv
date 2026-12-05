@@ -1,0 +1,250 @@
+ISO3,Country Name,Region,in_master,in_country_table,recipient,hosts_entity,entities_n,role
+ABW,Aruba,,True,False,False,False,0,no GCF link
+AFG,Afghanistan,Asia and the Pacific,True,True,True,False,0,recipient only
+AGO,Angola,Africa,True,True,True,False,0,recipient only
+AIA,Anguilla,,True,False,False,False,0,no GCF link
+ALA,Åland Islands,,True,False,False,False,0,no GCF link
+ALB,Albania,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+AND,Andorra,"Eastern Europe, Central Asia, and the Middle East",True,True,False,False,0,"listed in country table, no activity"
+ARE,United Arab Emirates,"Eastern Europe, Central Asia, and the Middle East",True,True,False,False,0,"listed in country table, no activity"
+ARG,Argentina,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+ARM,Armenia,"Eastern Europe, Central Asia, and the Middle East",True,True,True,True,2,recipient and entity host
+ASM,American Samoa,,True,False,False,False,0,no GCF link
+ATA,Antarctica,,True,False,False,False,0,no GCF link
+ATF,French Southern Territories,,True,False,False,False,0,no GCF link
+ATG,Antigua and Barbuda,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+AUS,Australia,,True,False,False,True,4,entity host only
+AUT,Austria,,True,False,False,True,2,entity host only
+AZE,Azerbaijan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+BDI,Burundi,Africa,True,True,True,False,0,recipient only
+BEL,Belgium,,True,False,False,True,1,entity host only
+BEN,Benin,Africa,True,True,True,True,1,recipient and entity host
+BES,"Bonaire, Sint Eustatius and Saba",,True,False,False,False,0,no GCF link
+BFA,Burkina Faso,Africa,True,True,True,True,1,recipient and entity host
+BGD,Bangladesh,Asia and the Pacific,True,True,True,True,2,recipient and entity host
+BGR,Bulgaria,,True,False,False,False,0,no GCF link
+BHR,Bahrain,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+BHS,Bahamas,Latin America and the Caribbean,True,True,True,False,0,recipient only
+BIH,Bosnia and Herzegovina,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+BLM,Saint Barthélemy,,True,False,False,False,0,no GCF link
+BLR,Belarus,,True,False,False,False,0,no GCF link
+BLZ,Belize,Latin America and the Caribbean,True,True,True,True,3,recipient and entity host
+BMU,Bermuda,,True,False,False,False,0,no GCF link
+BOL,"Bolivia, Plurinational State of",Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+BRA,Brazil,Latin America and the Caribbean,True,True,True,True,3,recipient and entity host
+BRB,Barbados,Latin America and the Caribbean,True,True,True,True,3,recipient and entity host
+BRN,Brunei Darussalam,Asia and the Pacific,True,True,False,False,0,"listed in country table, no activity"
+BTN,Bhutan,Asia and the Pacific,True,True,True,True,2,recipient and entity host
+BVT,Bouvet Island,,True,False,False,False,0,no GCF link
+BWA,Botswana,Africa,True,True,True,False,0,recipient only
+CAF,Central African Republic,Africa,True,True,True,False,0,recipient only
+CAN,Canada,,True,False,False,False,0,no GCF link
+CCK,Cocos (Keeling) Islands,,True,False,False,False,0,no GCF link
+CHE,Switzerland,,True,False,False,True,5,entity host only
+CHL,Chile,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+CHN,China,Asia and the Pacific,True,True,True,True,2,recipient and entity host
+CIV,Côte d'Ivoire,Africa,True,True,True,True,3,recipient and entity host
+CMR,Cameroon,Africa,True,True,True,False,0,recipient only
+COD,"Congo, The Democratic Republic of the",Africa,True,True,True,False,0,recipient only
+COG,Congo,Africa,True,True,True,False,0,recipient only
+COK,Cook Islands,Asia and the Pacific,True,True,True,True,2,recipient and entity host
+COL,Colombia,Latin America and the Caribbean,True,True,True,True,3,recipient and entity host
+COM,Comoros,Africa,True,True,True,False,0,recipient only
+CPV,Cabo Verde,Africa,True,True,True,False,0,recipient only
+CRI,Costa Rica,Latin America and the Caribbean,True,True,True,True,2,recipient and entity host
+CUB,Cuba,Latin America and the Caribbean,True,True,True,False,0,recipient only
+CUW,Curaçao,,True,False,False,False,0,no GCF link
+CXR,Christmas Island,,True,False,False,False,0,no GCF link
+CYM,Cayman Islands,,True,False,False,False,0,no GCF link
+CYP,Cyprus,,True,False,False,False,0,no GCF link
+CZE,Czechia,,True,False,False,True,1,entity host only
+DEU,Germany,,True,False,False,True,2,entity host only
+DJI,Djibouti,Africa,True,True,True,False,0,recipient only
+DMA,Dominica,Latin America and the Caribbean,True,True,True,False,0,recipient only
+DNK,Denmark,,True,False,False,False,0,no GCF link
+DOM,Dominican Republic,Latin America and the Caribbean,True,True,True,False,0,recipient only
+DZA,Algeria,Africa,True,True,True,False,0,recipient only
+ECU,Ecuador,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+EGY,Egypt,Africa,True,True,True,False,0,recipient only
+ERI,Eritrea,Africa,True,True,True,False,0,recipient only
+ESH,Western Sahara,,True,False,False,False,0,no GCF link
+ESP,Spain,,True,False,False,True,1,entity host only
+EST,Estonia,,True,False,False,False,0,no GCF link
+ETH,Ethiopia,Africa,True,True,True,True,1,recipient and entity host
+FIN,Finland,,True,False,False,True,1,entity host only
+FJI,Fiji,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+FLK,Falkland Islands (Malvinas),,True,False,False,False,0,no GCF link
+FRA,France,,True,False,False,True,8,entity host only
+FRO,Faroe Islands,,True,False,False,False,0,no GCF link
+FSM,"Micronesia, Federated States of",Asia and the Pacific,True,True,True,True,2,recipient and entity host
+GAB,Gabon,Africa,True,True,True,False,0,recipient only
+GBR,United Kingdom,,True,False,False,True,4,entity host only
+GEO,Georgia,"Eastern Europe, Central Asia, and the Middle East",True,True,True,True,2,recipient and entity host
+GGY,Guernsey,,True,False,False,False,0,no GCF link
+GHA,Ghana,Africa,True,True,True,True,2,recipient and entity host
+GIB,Gibraltar,,True,False,False,False,0,no GCF link
+GIN,Guinea,Africa,True,True,True,False,0,recipient only
+GLP,Guadeloupe,,True,False,False,False,0,no GCF link
+GMB,Gambia,Africa,True,True,True,False,0,recipient only
+GNB,Guinea-Bissau,Africa,True,True,True,False,0,recipient only
+GNQ,Equatorial Guinea,Africa,True,True,True,False,0,recipient only
+GRC,Greece,,True,False,False,False,0,no GCF link
+GRD,Grenada,Latin America and the Caribbean,True,True,True,False,0,recipient only
+GRL,Greenland,,True,False,False,False,0,no GCF link
+GTM,Guatemala,Latin America and the Caribbean,True,True,True,False,0,recipient only
+GUF,French Guiana,,True,False,False,False,0,no GCF link
+GUM,Guam,,True,False,False,False,0,no GCF link
+GUY,Guyana,Latin America and the Caribbean,True,True,True,False,0,recipient only
+HKG,Hong Kong,,True,False,False,False,0,no GCF link
+HMD,Heard Island and McDonald Islands,,True,False,False,False,0,no GCF link
+HND,Honduras,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+HRV,Croatia,,True,False,False,False,0,no GCF link
+HTI,Haiti,Latin America and the Caribbean,True,True,True,False,0,recipient only
+HUN,Hungary,,True,False,False,False,0,no GCF link
+IDN,Indonesia,Asia and the Pacific,True,True,True,True,3,recipient and entity host
+IMN,Isle of Man,,True,False,False,False,0,no GCF link
+IND,India,Asia and the Pacific,True,True,True,True,5,recipient and entity host
+IOT,British Indian Ocean Territory,,True,False,False,False,0,no GCF link
+IRL,Ireland,,True,False,False,False,0,no GCF link
+IRN,"Iran, Islamic Republic of","Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+IRQ,Iraq,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+ISL,Iceland,,True,False,False,False,0,no GCF link
+ISR,Israel,"Eastern Europe, Central Asia, and the Middle East",True,True,False,False,0,"listed in country table, no activity"
+ITA,Italy,,True,False,False,True,4,entity host only
+JAM,Jamaica,Latin America and the Caribbean,True,True,True,True,2,recipient and entity host
+JEY,Jersey,,True,False,False,False,0,no GCF link
+JOR,Jordan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,True,2,recipient and entity host
+JPN,Japan,,True,False,False,True,4,entity host only
+KAZ,Kazakhstan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,True,1,recipient and entity host
+KEN,Kenya,Africa,True,True,True,True,5,recipient and entity host
+KGZ,Kyrgyzstan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,True,2,recipient and entity host
+KHM,Cambodia,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+KIR,Kiribati,Asia and the Pacific,True,True,True,False,0,recipient only
+KNA,Saint Kitts and Nevis,Latin America and the Caribbean,True,True,True,False,0,recipient only
+KOR,"Korea, Republic of",Asia and the Pacific,True,True,True,True,4,recipient and entity host
+KWT,Kuwait,"Eastern Europe, Central Asia, and the Middle East",True,True,False,False,0,"listed in country table, no activity"
+LAO,Lao People's Democratic Republic,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+LBN,Lebanon,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+LBR,Liberia,Africa,True,True,True,False,0,recipient only
+LBY,Libya,Africa,True,True,True,False,0,recipient only
+LCA,Saint Lucia,Latin America and the Caribbean,True,True,True,True,2,recipient and entity host
+LIE,Liechtenstein,,True,False,False,False,0,no GCF link
+LKA,Sri Lanka,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+LSO,Lesotho,Africa,True,True,True,False,0,recipient only
+LTU,Lithuania,,True,False,False,False,0,no GCF link
+LUX,Luxembourg,,True,False,False,True,2,entity host only
+LVA,Latvia,,True,False,False,False,0,no GCF link
+MAC,Macao,,True,False,False,False,0,no GCF link
+MAF,Saint Martin (French part),,True,False,False,False,0,no GCF link
+MAR,Morocco,Africa,True,True,True,True,5,recipient and entity host
+MCO,Monaco,,True,False,False,False,0,no GCF link
+MDA,"Moldova, Republic of","Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+MDG,Madagascar,Africa,True,True,True,False,0,recipient only
+MDV,Maldives,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+MEX,Mexico,Latin America and the Caribbean,True,True,True,True,3,recipient and entity host
+MHL,Marshall Islands,Asia and the Pacific,True,True,True,False,0,recipient only
+MKD,North Macedonia,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+MLI,Mali,Africa,True,True,True,True,2,recipient and entity host
+MLT,Malta,,True,False,False,False,0,no GCF link
+MMR,Myanmar,Asia and the Pacific,True,True,True,False,0,recipient only
+MNE,Montenegro,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+MNG,Mongolia,Asia and the Pacific,True,True,True,True,2,recipient and entity host
+MNP,Northern Mariana Islands,,True,False,False,False,0,no GCF link
+MOZ,Mozambique,Africa,True,True,True,False,0,recipient only
+MRT,Mauritania,Africa,True,True,True,False,0,recipient only
+MSR,Montserrat,,True,False,False,False,0,no GCF link
+MTQ,Martinique,,True,False,False,False,0,no GCF link
+MUS,Mauritius,Africa,True,True,True,True,3,recipient and entity host
+MWI,Malawi,Africa,True,True,True,False,0,recipient only
+MYS,Malaysia,Asia and the Pacific,True,True,True,False,0,recipient only
+MYT,Mayotte,,True,False,False,False,0,no GCF link
+NAM,Namibia,Africa,True,True,True,True,2,recipient and entity host
+NCL,New Caledonia,,True,False,False,True,1,entity host only
+NER,Niger,Africa,True,True,True,False,0,recipient only
+NFK,Norfolk Island,,True,False,False,False,0,no GCF link
+NGA,Nigeria,Africa,True,True,True,True,4,recipient and entity host
+NIC,Nicaragua,Latin America and the Caribbean,True,True,True,False,0,recipient only
+NIU,Niue,Asia and the Pacific,True,True,True,False,0,recipient only
+NLD,Netherlands,,True,False,False,True,3,entity host only
+NOR,Norway,,True,False,False,False,0,no GCF link
+NPL,Nepal,Asia and the Pacific,True,True,True,True,4,recipient and entity host
+NRU,Nauru,Asia and the Pacific,True,True,True,False,0,recipient only
+NZL,New Zealand,,True,False,False,False,0,no GCF link
+OMN,Oman,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+PAK,Pakistan,Asia and the Pacific,True,True,True,True,3,recipient and entity host
+PAN,Panama,Latin America and the Caribbean,True,True,True,True,2,recipient and entity host
+PCN,Pitcairn,,True,False,False,False,0,no GCF link
+PER,Peru,Latin America and the Caribbean,True,True,True,True,2,recipient and entity host
+PHL,Philippines,Asia and the Pacific,True,True,True,True,3,recipient and entity host
+PLW,Palau,Asia and the Pacific,True,True,True,False,0,recipient only
+PNG,Papua New Guinea,Asia and the Pacific,True,True,True,False,0,recipient only
+POL,Poland,,True,False,False,False,0,no GCF link
+PRI,Puerto Rico,,True,False,False,False,0,no GCF link
+PRK,"Korea, Democratic People's Republic of",Asia and the Pacific,True,True,True,False,0,recipient only
+PRT,Portugal,,True,False,False,False,0,no GCF link
+PRY,Paraguay,Latin America and the Caribbean,True,True,True,False,0,recipient only
+PSE,"Palestine, State of","Eastern Europe, Central Asia, and the Middle East",True,True,True,True,1,recipient and entity host
+PYF,French Polynesia,,True,False,False,False,0,no GCF link
+QAT,Qatar,"Eastern Europe, Central Asia, and the Middle East",True,True,False,False,0,"listed in country table, no activity"
+REU,Réunion,,True,False,False,False,0,no GCF link
+ROU,Romania,,True,False,False,False,0,no GCF link
+RUS,Russian Federation,,True,False,False,False,0,no GCF link
+RWA,Rwanda,Africa,True,True,True,True,2,recipient and entity host
+SAU,Saudi Arabia,"Eastern Europe, Central Asia, and the Middle East",True,True,False,True,1,entity host only
+SDN,Sudan,Africa,True,True,True,False,0,recipient only
+SEN,Senegal,Africa,True,True,True,True,2,recipient and entity host
+SGP,Singapore,Asia and the Pacific,True,True,False,False,0,"listed in country table, no activity"
+SGS,South Georgia and the South Sandwich Islands,,True,False,False,False,0,no GCF link
+SHN,"Saint Helena, Ascension and Tristan da Cunha",,True,False,False,False,0,no GCF link
+SJM,Svalbard and Jan Mayen,,True,False,False,False,0,no GCF link
+SLB,Solomon Islands,Asia and the Pacific,True,True,True,False,0,recipient only
+SLE,Sierra Leone,Africa,True,True,True,False,0,recipient only
+SLV,El Salvador,Latin America and the Caribbean,True,True,True,False,0,recipient only
+SMR,San Marino,"Eastern Europe, Central Asia, and the Middle East",True,True,False,False,0,"listed in country table, no activity"
+SOM,Somalia,Africa,True,True,True,False,0,recipient only
+SPM,Saint Pierre and Miquelon,,True,False,False,False,0,no GCF link
+SRB,Serbia,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+SSD,South Sudan,Africa,True,True,True,False,0,recipient only
+STP,Sao Tome and Principe,Africa,True,True,True,False,0,recipient only
+SUR,Suriname,Latin America and the Caribbean,True,True,True,False,0,recipient only
+SVK,Slovakia,,True,False,False,False,0,no GCF link
+SVN,Slovenia,,True,False,False,False,0,no GCF link
+SWE,Sweden,,True,False,False,True,1,entity host only
+SWZ,Eswatini,Africa,True,True,True,False,0,recipient only
+SXM,Sint Maarten (Dutch part),,True,False,False,False,0,no GCF link
+SYC,Seychelles,Africa,True,True,True,False,0,recipient only
+SYR,Syrian Arab Republic,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+TCA,Turks and Caicos Islands,,True,False,False,False,0,no GCF link
+TCD,Chad,Africa,True,True,True,False,0,recipient only
+TGO,Togo,Africa,True,True,True,True,2,recipient and entity host
+THA,Thailand,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+TJK,Tajikistan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,True,1,recipient and entity host
+TKL,Tokelau,,True,False,False,False,0,no GCF link
+TKM,Turkmenistan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+TLS,Timor-Leste,Asia and the Pacific,True,True,True,False,0,recipient only
+TON,Tonga,Asia and the Pacific,True,True,True,False,0,recipient only
+TTO,Trinidad and Tobago,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+TUN,Tunisia,Africa,True,True,True,True,2,recipient and entity host
+TUR,Türkiye,,True,False,False,False,0,no GCF link
+TUV,Tuvalu,Asia and the Pacific,True,True,True,False,0,recipient only
+TWN,"Taiwan, Province of China",,True,False,False,False,0,no GCF link
+TZA,"Tanzania, United Republic of",Africa,True,True,True,True,2,recipient and entity host
+UGA,Uganda,Africa,True,True,True,True,1,recipient and entity host
+UKR,Ukraine,,True,False,False,False,0,no GCF link
+UMI,United States Minor Outlying Islands,,True,False,False,False,0,no GCF link
+URY,Uruguay,Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+USA,United States,,True,False,False,True,14,entity host only
+UZB,Uzbekistan,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+VAT,Holy See (Vatican City State),Non-Eligible,True,True,False,False,0,"listed in country table, no activity"
+VCT,Saint Vincent and the Grenadines,Latin America and the Caribbean,True,True,True,False,0,recipient only
+VEN,"Venezuela, Bolivarian Republic of",Latin America and the Caribbean,True,True,True,True,1,recipient and entity host
+VGB,"Virgin Islands, British",,True,False,False,False,0,no GCF link
+VIR,"Virgin Islands, U.S.",,True,False,False,False,0,no GCF link
+VNM,Viet Nam,Asia and the Pacific,True,True,True,True,2,recipient and entity host
+VUT,Vanuatu,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+WLF,Wallis and Futuna,,True,False,False,False,0,no GCF link
+WSM,Samoa,Asia and the Pacific,True,True,True,True,1,recipient and entity host
+YEM,Yemen,"Eastern Europe, Central Asia, and the Middle East",True,True,True,False,0,recipient only
+ZAF,South Africa,Africa,True,True,True,True,2,recipient and entity host
+ZMB,Zambia,Africa,True,True,True,True,2,recipient and entity host
+ZWE,Zimbabwe,Africa,True,True,True,True,1,recipient and entity host

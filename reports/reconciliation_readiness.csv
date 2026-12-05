@@ -1,0 +1,156 @@
+ISO3,Country Name,countries_n,readiness_n,count_diff,count_match
+AFG,Afghanistan,3,3.0,0.0,True
+ALB,Albania,7,7.0,0.0,True
+DZA,Algeria,2,2.0,0.0,True
+AND,Andorra,0,0.0,0.0,True
+AGO,Angola,5,5.0,0.0,True
+ATG,Antigua and Barbuda,10,10.0,0.0,True
+ARG,Argentina,11,11.0,0.0,True
+ARM,Armenia,8,8.0,0.0,True
+AZE,Azerbaijan,5,5.0,0.0,True
+BHS,Bahamas,11,11.0,0.0,True
+BHR,Bahrain,0,0.0,0.0,True
+BGD,Bangladesh,8,8.0,0.0,True
+BRB,Barbados,5,5.0,0.0,True
+BLZ,Belize,25,25.0,0.0,True
+BEN,Benin,13,13.0,0.0,True
+BTN,Bhutan,8,8.0,0.0,True
+BOL,Bolivia (Plurinational State of),10,10.0,0.0,True
+BIH,Bosnia and Herzegovina,4,4.0,0.0,True
+BWA,Botswana,6,6.0,0.0,True
+BRA,Brazil,14,14.0,0.0,True
+BRN,Brunei Darussalam,0,0.0,0.0,True
+BFA,Burkina Faso,10,10.0,0.0,True
+BDI,Burundi,6,6.0,0.0,True
+CPV,Cabo Verde,6,6.0,0.0,True
+KHM,Cambodia,14,14.0,0.0,True
+CMR,Cameroon,5,5.0,0.0,True
+CAF,Central African Republic (the),7,7.0,0.0,True
+TCD,Chad,12,12.0,0.0,True
+CHL,Chile,14,14.0,0.0,True
+CHN,China,0,0.0,0.0,True
+COL,Colombia,18,18.0,0.0,True
+COM,Comoros (the),5,5.0,0.0,True
+COG,Congo,5,5.0,0.0,True
+COK,Cook Islands,9,9.0,0.0,True
+CRI,Costa Rica,8,8.0,0.0,True
+CIV,Cote d'Ivoire,12,12.0,0.0,True
+CUB,Cuba,12,12.0,0.0,True
+PRK,Democratic People's Republic of Korea (the),1,1.0,0.0,True
+COD,Democratic Republic of the Congo (the),10,10.0,0.0,True
+DJI,Djibouti,6,6.0,0.0,True
+DMA,Dominica,14,14.0,0.0,True
+DOM,Dominican Republic (the),10,10.0,0.0,True
+ECU,Ecuador,15,15.0,0.0,True
+EGY,Egypt,3,3.0,0.0,True
+SLV,El Salvador,11,11.0,0.0,True
+GNQ,Equatorial Guinea,9,9.0,0.0,True
+ERI,Eritrea,3,3.0,0.0,True
+SWZ,Eswatini,10,10.0,0.0,True
+ETH,Ethiopia,5,5.0,0.0,True
+FJI,Fiji,3,3.0,0.0,True
+GAB,Gabon,7,7.0,0.0,True
+GMB,Gambia,6,6.0,0.0,True
+GEO,Georgia,8,8.0,0.0,True
+GHA,Ghana,7,7.0,0.0,True
+GRD,Grenada,11,11.0,0.0,True
+GTM,Guatemala,13,13.0,0.0,True
+GIN,Guinea,10,10.0,0.0,True
+GNB,Guinea-Bissau,6,6.0,0.0,True
+GUY,Guyana,7,7.0,0.0,True
+HTI,Haiti,11,11.0,0.0,True
+HND,Honduras,16,16.0,0.0,True
+IND,India,6,6.0,0.0,True
+IDN,Indonesia,5,5.0,0.0,True
+IRN,Iran (Islamic Republic of),3,3.0,0.0,True
+IRQ,Iraq,5,5.0,0.0,True
+ISR,Israel,0,0.0,0.0,True
+JAM,Jamaica,16,16.0,0.0,True
+JOR,Jordan,9,9.0,0.0,True
+KAZ,Kazakhstan,4,4.0,0.0,True
+KEN,Kenya,8,8.0,0.0,True
+KIR,Kiribati,2,2.0,0.0,True
+KWT,Kuwait,0,0.0,0.0,True
+KGZ,Kyrgyzstan,6,6.0,0.0,True
+LAO,Lao People's Democratic Republic (the),17,17.0,0.0,True
+LBN,Lebanon,5,5.0,0.0,True
+LSO,Lesotho,5,5.0,0.0,True
+LBR,Liberia,6,6.0,0.0,True
+LBY,Libya,3,3.0,0.0,True
+MDG,Madagascar,6,6.0,0.0,True
+MWI,Malawi,5,5.0,0.0,True
+MYS,Malaysia,5,5.0,0.0,True
+MDV,Maldives,5,5.0,0.0,True
+MLI,Mali,12,12.0,0.0,True
+MHL,Marshall Islands,4,4.0,0.0,True
+MRT,Mauritania,4,4.0,0.0,True
+MUS,Mauritius,8,8.0,0.0,True
+MEX,Mexico,8,8.0,0.0,True
+FSM,Micronesia (Federated States of),9,9.0,0.0,True
+MDA,Moldova,4,4.0,0.0,True
+MNG,Mongolia,10,10.0,0.0,True
+MNE,Montenegro,5,5.0,0.0,True
+MAR,Morocco,11,11.0,0.0,True
+MOZ,Mozambique,8,8.0,0.0,True
+MMR,Myanmar,7,7.0,0.0,True
+NAM,Namibia,7,7.0,0.0,True
+NRU,Naoero,4,4.0,0.0,True
+NPL,Nepal,7,7.0,0.0,True
+NIC,Nicaragua,12,12.0,0.0,True
+NER,Niger (the),8,8.0,0.0,True
+NGA,Nigeria,6,6.0,0.0,True
+NIU,Niue,4,4.0,0.0,True
+MKD,North Macedonia,6,6.0,0.0,True
+OMN,Oman,6,6.0,0.0,True
+PAK,Pakistan,9,9.0,0.0,True
+PLW,Palau,7,7.0,0.0,True
+PAN,Panama,11,11.0,0.0,True
+PNG,Papua New Guinea,5,5.0,0.0,True
+PRY,Paraguay,12,12.0,0.0,True
+PER,Peru,13,13.0,0.0,True
+PHL,Philippines (the),7,7.0,0.0,True
+QAT,Qatar,0,0.0,0.0,True
+KOR,Republic of Korea (the),1,1.0,0.0,True
+RWA,Rwanda,10,10.0,0.0,True
+KNA,Saint Kitts and Nevis,13,13.0,0.0,True
+LCA,Saint Lucia,18,18.0,0.0,True
+VCT,Saint Vincent and the Grenadines,9,9.0,0.0,True
+WSM,Samoa,2,2.0,0.0,True
+SMR,San Marino,0,0.0,0.0,True
+STP,Sao Tome and Principe,5,5.0,0.0,True
+SAU,Saudi Arabia,0,0.0,0.0,True
+SEN,Senegal,13,13.0,0.0,True
+SRB,Serbia,5,5.0,0.0,True
+SYC,Seychelles,7,7.0,0.0,True
+SLE,Sierra Leone,8,8.0,0.0,True
+SGP,Singapore,0,0.0,0.0,True
+SLB,Solomon Islands,3,3.0,0.0,True
+SOM,Somalia,3,3.0,0.0,True
+ZAF,South Africa,4,4.0,0.0,True
+SSD,South Sudan,2,2.0,0.0,True
+LKA,Sri Lanka,6,6.0,0.0,True
+PSE,State of Palestine,8,8.0,0.0,True
+SDN,Sudan,4,4.0,0.0,True
+SUR,Suriname,8,8.0,0.0,True
+SYR,Syrian Arab Republic,3,3.0,0.0,True
+TJK,Tajikistan,6,6.0,0.0,True
+TZA,Tanzania,4,4.0,0.0,True
+THA,Thailand,11,11.0,0.0,True
+TLS,Timor-Leste,6,6.0,0.0,True
+TGO,Togo,11,11.0,0.0,True
+TON,Tonga,12,12.0,0.0,True
+TTO,Trinidad and Tobago,13,13.0,0.0,True
+TUN,Tunisia,9,9.0,0.0,True
+TKM,Turkmenistan,3,3.0,0.0,True
+TUV,Tuvalu,4,4.0,0.0,True
+UGA,Uganda,3,3.0,0.0,True
+ARE,United Arab Emirates,0,0.0,0.0,True
+URY,Uruguay,17,17.0,0.0,True
+UZB,Uzbekistan,2,2.0,0.0,True
+VUT,Vanuatu,10,10.0,0.0,True
+VAT,Vatican City,0,0.0,0.0,True
+VEN,Venezuela (Bolivarian Republic of),2,2.0,0.0,True
+VNM,Viet Nam,6,6.0,0.0,True
+YEM,Yemen,6,6.0,0.0,True
+ZMB,Zambia,9,9.0,0.0,True
+ZWE,Zimbabwe,7,7.0,0.0,True
