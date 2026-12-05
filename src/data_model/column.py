@@ -60,6 +60,7 @@ class Column:
     kind: Kind = Kind.TEXT
     optional: bool = False
     country_names: CountryNames = CountryNames.NONE
+    in_country_table: bool = False
     allowed_values: tuple[str, ...] = ()
     pattern: str | None = None
     date_format: str | None = None  # required when kind is DATE
@@ -97,6 +98,10 @@ class Column:
             raise ValueError(
                 f"{self.name}: allowed_values, pattern and country_names apply to text columns only"
             )
+        if self.in_country_table and self.country_names is CountryNames.NONE:
+            raise ValueError(
+                f"{self.name}: in_country_table applies to country-name columns only"
+            )
         if self.allowed_values and self.country_names is not CountryNames.NONE:
             raise ValueError(
                 f"{self.name}: a column cannot have both allowed_values and country_names"
@@ -107,7 +112,7 @@ class Column:
                 or self.country_names is not CountryNames.NONE
             ):
                 raise ValueError(
-                    f"{self.name}: a column has one of expected_values, pattern and country_names"
+                    f"{self.name}: a column has one of allowed_values, pattern and country_names"
                 )
             try:
                 re.compile(self.pattern)
@@ -117,7 +122,7 @@ class Column:
                 ) from exc
         if len(set(self.allowed_values)) != len(self.allowed_values):
             raise ValueError(
-                f"{self.name}: expected_values contains duplicates"
+                f"{self.name}: allowed_values contains duplicates"
             )
         if self.date_format:
             _check_date_format(self.name, self.date_format)
