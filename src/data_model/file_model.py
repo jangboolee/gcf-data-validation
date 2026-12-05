@@ -138,5 +138,12 @@ class FileModel:
         )
 
     @property
+    def country_table_columns(self) -> tuple[Column, ...]:
+        """Country-name columns whose countries must also be records of the country table."""
+        return tuple(
+            c for c in self.country_name_columns if c.in_country_table
+        )
+
+    @property
     def required_columns(self) -> tuple[Column, ...]:
         return tuple(c for c in self.columns if not c.optional)
