@@ -1,0 +1,4 @@
+from scripts.build_country_master import main as build_country_master
+from scripts.build_data_dictionary import main as build_data_dictionary
+from scripts.build_rule_catalogue import main as build_rule_catalogue
+from scripts.run_validation_rules import main as run_validation_rules
