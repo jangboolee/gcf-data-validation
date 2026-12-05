@@ -77,10 +77,7 @@ class FileModel:
                     f"{self.file_name}: reference {self.reference!r} is not in columns"
                 )
             # 08: Check that the reference key column is text
-            if (
-                self.get_column_by_namecolumn(self.reference).kind
-                is not Kind.TEXT
-            ):
+            if self.get_column_by_name(self.reference).kind is not Kind.TEXT:
                 raise ValueError(
                     f"{self.file_name}: reference {self.reference!r} must be a text column"
                 )
