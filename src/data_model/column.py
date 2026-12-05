@@ -73,8 +73,8 @@ class Column:
             match, for a text column. Defaults to None.
         date_format (str | None, optional): strptime format of a date column
             (required for dates, not allowed otherwise). Defaults to None.
-        description (str, optional): Description of the column meaning. Basis
-            of the data dictionary. Defaults to "".
+        description (str, optional): Description of the column meaning.
+            Published in the data dictionary. Defaults to "".
     """
 
     name: str
