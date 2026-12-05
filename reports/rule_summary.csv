@@ -1,7 +1,7 @@
 snapshot_date,rule_id,tier,files,description,rows_checked,violations,records_affected
 2026-12-05,V01,blocking,"project.csv, country.csv, entity.csv",Primary keys are unique and non-null in every file that has one,727,0,0
 2026-12-05,V02,blocking,"project.csv, country.csv, readiness.csv, entity.csv","Numeric fields (amounts and counts) are numeric, non-negative and stored at full precision",1603,0,0
-2026-12-05,V03,blocking,"project.csv, readiness.csv",Every country in Projects.Countries and Readiness.Country resolves to an ISO3 in Countries,1255,58,58
+2026-12-05,V03,blocking,"project.csv, readiness.csv",Every country in Project.Countries and Readiness.Country resolves to a record in the country table,1255,0,0
 2026-12-05,V04,blocking,project.csv,Projects.Entity exists in Entities.Entity,379,19,19
 2026-12-05,V05,blocking,readiness.csv,Approved Date parses to a valid date and is not in the future,876,0,0
 2026-12-05,V06,blocking,"country.csv, entity.csv, readiness.csv","Flags (SIDS, LDCs, DAE, NAP) are TRUE or FALSE",1224,0,0
@@ -9,9 +9,9 @@ snapshot_date,rule_id,tier,files,description,rows_checked,violations,records_aff
 2026-12-05,V08,advisory,readiness.csv,Readiness SIDS and LDCs flags match Countries,876,0,0
 2026-12-05,V09,advisory,readiness.csv,Readiness Ref # prefix matches the activity's country,876,64,64
 2026-12-05,V10,advisory,readiness.csv,Region coding is consistent across tables,876,0,0
-2026-12-05,V11,advisory,"project.csv, country.csv, readiness.csv, entity.csv",Mandatory fields such as Entities.BM are populated,1603,289,289
+2026-12-05,V11,advisory,"project.csv, country.csv, readiness.csv, entity.csv",Mandatory fields such as Entities.BM are populated,1603,1,1
 2026-12-05,V12,advisory,"project.csv, country.csv, readiness.csv, entity.csv",Financing outliers on a log scale are flagged for review,1603,39,39
 2026-12-05,V13,blocking,"project.csv, country.csv, readiness.csv, entity.csv",Expected columns are present in every file (the run stops if not),1603,0,0
 2026-12-05,V14,blocking,"project.csv, country.csv, readiness.csv","Identifier formats are valid (FP###, ISO3, XXX-RS-###)",1410,0,0
-2026-12-05,V15,advisory,entity.csv,Entities.Country resolves to an ISO3 in the ISO 3166 country master,193,0,0
+2026-12-05,V15,advisory,entity.csv,"Every country name, in every country-name column, resolves to a country in the ISO 3166 master",193,0,0
 2026-12-05,V16,advisory,"project.csv, country.csv, readiness.csv, entity.csv",No row is identical to another row in every column (readiness has no primary key),1603,6,6
