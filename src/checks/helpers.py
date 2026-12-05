@@ -2,15 +2,16 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections.abc import Callable, Iterable
 
 import pandas as pd
 
 from src.checks import config
-from src.data_model.column import CountryNames
+from src.data_model.column import Column, CountryNames
 from src.data_model.file_model import FileModel
 from src.definitions.files import COUNTRY, MASTER, READINESS
 
-Tables = dict[str, pd.DataFrame]  # keyed by FileModel.file_name
+Tables = dict[str, pd.DataFrame]
 VIOLATION_COLS = ["table", "row", "key", "field", "value", "message"]
 
 
@@ -58,7 +59,7 @@ def frame(table_name, rows, keys, field, values, message) -> pd.DataFrame:
 
 
 def violations(
-    df: pd.DataFrame, mask, model: FileModel, field: str | None, message: str
+    df: pd.DataFrame, mask, model: FileModel, field: str, message: str
 ) -> pd.DataFrame:
     mask = pd.Series(mask, index=df.index).fillna(False).astype(bool)
     bad = df.loc[mask]
@@ -86,15 +87,6 @@ def normalize_country(name) -> str | None:
     return config.COUNTRY_ALIASES.get(s, s)
 
 
-def country_lookup(t: Tables) -> dict[str, str]:
-    """normalised country name -> ISO3, from the country table."""
-    c = table(t, COUNTRY)
-    return {
-        normalize_country(n): iso
-        for n, iso in zip(c["Country Name"], c[COUNTRY.key])
-    }
-
-
 def split_countries(cell) -> list[str]:
     """Split a multi-valued country cell. Limitation: a name that contains a comma is split wrongly."""
     if pd.isna(cell):
@@ -103,39 +95,92 @@ def split_countries(cell) -> list[str]:
 
 
 def readiness_iso(t: Tables) -> pd.Series:
-    """ISO3 of each readiness row's country (NaN where it does not resolve)."""
-    return (
-        table(t, READINESS)["Country"]
-        .map(normalize_country)
-        .map(country_lookup(t))
-    )
+    """ISO3 of each readiness row's country (NaN where it does not resolve; a regional activity that
+    lists several countries has no single one)."""
+    return table(t, READINESS)["Country"].map(country_resolver(t))
+
+
+def listed_names(cell, column: Column) -> list[str]:
+    """The country names in one cell of a country-name column. A blank cell lists none: blanks are
+    the mandatory-field check's business."""
+    if column.country_names is CountryNames.MULTIPLE:
+        return split_countries(cell)
+    return [] if pd.isna(cell) else [str(cell)]
+
+
+def country_resolver(t: Tables) -> Callable[[str], str | None]:
+    """name -> ISO3, or None if the name is not a known country. One path for every table: the
+    ISO 3166 master (with GCF's own spellings as aliases)."""
+    lookup = master_lookup(t)
+    return lambda name: lookup.get(fold_country(name))
+
+
+MENTION_COLS = [
+    "table",
+    "row",
+    "key",
+    "field",
+    "name",
+    COUNTRY.key,
+    "in_country_table",
+]
+
+
+def country_mentions(t: Tables, models: Iterable[FileModel]) -> pd.DataFrame:
+    """One row per country name written in a country-name column of the given models, resolved to
+    its ISO3 (NaN if unknown). `in_country_table` carries the column's declaration. Blank cells
+    mention nothing. Both country rules, the reconciliations and the roles report start here."""
+    resolve = country_resolver(t)
+    rows = []
+    for m in models:
+        df = table(t, m)
+        for col in m.country_name_columns:
+            for row, label, cell in zip(
+                sheet_rows(df.index), record_labels(df, m), df[col.name]
+            ):
+                rows += [
+                    (
+                        m.file_name,
+                        row,
+                        label,
+                        col.name,
+                        name,
+                        resolve(name),
+                        col.in_country_table,
+                    )
+                    for name in listed_names(cell, col)
+                ]
+    out = pd.DataFrame(rows, columns=MENTION_COLS)
+    out["in_country_table"] = out["in_country_table"].astype(bool)
+    return out
+
+
+def mentions_as_violations(
+    mentions: pd.DataFrame, message: str
+) -> pd.DataFrame:
+    return pd.DataFrame(
+        {
+            "table": mentions["table"],
+            "row": mentions["row"],
+            "key": mentions["key"],
+            "field": mentions["field"],
+            "value": mentions["name"],
+            "message": message,
+        },
+        columns=VIOLATION_COLS,
+    ).reset_index(drop=True)
 
 
 def country_pairs(t: Tables, model: FileModel) -> pd.DataFrame:
-    """One row (row, ISO3) per record and country listed in the model's country-name columns.
-
-    Names are resolved against the country table; names that do not resolve are dropped (rule V03
-    reports them). A country listed twice in one record counts once. Records are told apart by row:
-    readiness has no primary key."""
-    lookup = country_lookup(t)
-    df = table(t, model)
-    pairs = []
-    for row, *cells in zip(
-        sheet_rows(df.index), *(df[c.name] for c in model.country_name_columns)
-    ):
-        for col, cell in zip(model.country_name_columns, cells):
-            names = (
-                split_countries(cell)
-                if col.country_names is CountryNames.MULTIPLE
-                else ([] if pd.isna(cell) else [cell])
-            )
-            pairs += [(row, lookup.get(normalize_country(n))) for n in names]
-    out = (
-        pd.DataFrame(pairs, columns=["row", COUNTRY.key])
-        .dropna(subset=[COUNTRY.key])
+    """One row (row, ISO3) per record and known country the model's country-name columns list. A
+    country listed twice in one record counts once. Records are told apart by row: readiness has no
+    primary key."""
+    m = country_mentions(t, [model])
+    return (
+        m.dropna(subset=[COUNTRY.key])[["row", COUNTRY.key]]
         .drop_duplicates()
+        .reset_index(drop=True)
     )
-    return out.reset_index(drop=True)
 
 
 def fold_country(name) -> str | None:
