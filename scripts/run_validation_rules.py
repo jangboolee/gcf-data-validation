@@ -22,7 +22,7 @@ OUT_DIR = Path(".") / "reports"
 TODAY_DT = date.today().isoformat()
 
 
-def check_validation_rules(
+def run_validation_rules(
     tables: Tables, rules: Iterable[Rule] = RULES
 ) -> tuple[pd.DataFrame, pd.DataFrame, bool]:
     """Run the active rules in registry order. Returns (violations, summary, halted).
@@ -63,7 +63,7 @@ def main() -> int:
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     tables = load_tables()
-    violations, summary, halted = check_validation_rules(tables)
+    violations, summary, halted = run_validation_rules(tables)
     for df in (violations, summary):
         df.insert(0, "snapshot_date", TODAY_DT)
     violations.to_csv(OUT_DIR / "violations.csv", index=False)
