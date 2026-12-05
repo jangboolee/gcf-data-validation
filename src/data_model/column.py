@@ -6,8 +6,8 @@ from datetime import datetime
 from enum import Enum
 
 
-class Kind(str, Enum):
-    """What a column holds. The kind decides which checks apply to it."""
+class Kind(Enum):
+    """Enum class of the data type of a column."""
 
     TEXT = "text"
     BOOLEAN = "boolean"
@@ -16,17 +16,31 @@ class Kind(str, Enum):
     AMOUNT = "amount"
 
 
-class CountryNames(str, Enum):
-    """Whether a text column holds country names that must resolve to an ISO3
-    in the country table."""
+class CountryNames(Enum):
+    """Enum class of the type of country names a country name column can be:
+    1. None: Not a country name column (default)
+    2. Single: One country name per cell.
+    3. Multiple: Multiple comma-separated country names per cell.
+    """
 
     NONE = "none"
-    SINGLE = "single"  # one country name per cell
-    MULTIPLE = "multiple"  # comma-separated names in one cell
+    SINGLE = "single"
+    MULTIPLE = "multiple"
 
 
 def _check_date_format(name: str, fmt: str) -> None:
-    """Reject formats that cannot round-trip, such as a typo ('%Q') or no directive at all."""
+    """Helper to check if a date format of a date column resolves to a valid
+    datetime object.
+
+    Args:
+        name (str): Column name.
+        fmt (str): Date format of the date column.
+
+    Raises:
+        ValueError: First error if there is no "%" directive.
+        ValueError: Second error if the format doesn't resolve to a valid date.
+    """
+
     if "%" not in fmt:
         raise ValueError(
             f"{name}: date_format {fmt!r} contains no % directive"
@@ -36,24 +50,31 @@ def _check_date_format(name: str, fmt: str) -> None:
         datetime.strptime(sample.strftime(fmt), fmt)
     except ValueError as exc:
         raise ValueError(
-            f"{name}: date_format {fmt!r} is not a valid strptime format ({exc})"
+            f"{name}: date_format {fmt!r} is not a valid format ({exc})"
         ) from exc
 
 
 @dataclass(frozen=True)
 class Column:
-    """Metadata of one column of a file.
+    """Metadata of a single column of a file.
 
     Attributes:
-        name: Header of the column in the CSV export.
-        kind: What the column holds (Kind).
-        optional: True if the cell may be empty. Everything else is reported by the
-            mandatory-field rule when blank.
-        country_names: For text columns holding country names, one or several per cell.
-        allowed_values: The closed list of values allowed in a text column (empty: not restricted).
-        pattern: Regular expression the whole cell must match, for a text column (None: no format check).
-        date_format: strptime format of a date column (required for dates, not allowed otherwise).
-        description: What the column means; this is what the data dictionary publishes.
+        name (str): Column name.
+        kind (Kind): Data type of the column.
+        optional (bool, optional): True if the cell may be empty. Everything
+            else is reported by the mandatory-field rule when blank. Defaults
+            to False.
+        country_names (CountryNames, optional): For text columns holding
+            country names, one or several per cell, using the CountryNames
+            enum. Defaults to CountryNames.None.
+        allowed_values (tuple[str, ...]): The closed tuple of values allowed in
+            a text column. Defaults to ().
+        pattern (str | None, optional): Regular expression the whole cell must
+            match, for a text column. Defaults to None.
+        date_format (str | None, optional): strptime format of a date column
+            (required for dates, not allowed otherwise). Defaults to None.
+        description (str, optional): Description of the column meaning. Basis
+            of the data dictionary. Defaults to "".
     """
 
     name: str
@@ -63,33 +84,42 @@ class Column:
     in_country_table: bool = False
     allowed_values: tuple[str, ...] = ()
     pattern: str | None = None
-    date_format: str | None = None  # required when kind is DATE
+    date_format: str | None = None
     description: str = ""
 
     def __post_init__(self) -> None:
+        """Column-level post-initialization validation checks."""
+
+        # 00: Check that the column header exists
         if not isinstance(self.name, str) or not self.name.strip():
             raise ValueError("column name must be a non-empty string")
+        # 01: Check that kind is defined using Kind enum
         if not isinstance(self.kind, Kind):
             raise TypeError(
                 f"{self.name}: kind must be a Kind, got {self.kind!r}"
             )
+        # 02: Check country_names is defined using CountryNames enum
         if not isinstance(self.country_names, CountryNames):
             raise TypeError(
                 f"{self.name}: country_names must be a CountryNames, got {self.country_names!r}"
             )
+        # 03: Check allowed_values is a tuple of strings
         if not isinstance(self.allowed_values, tuple) or not all(
             isinstance(v, str) for v in self.allowed_values
         ):
             raise TypeError(
                 f"{self.name}: allowed_values must be a tuple of strings (a list is not hashable)"
             )
-
+        # 04: Check date columns hold a defined date format
         if self.kind is Kind.DATE and not self.date_format:
             raise ValueError(f"{self.name}: date columns need a date_format")
+        # 05: Check date format is defined only for date columns
         if self.kind is not Kind.DATE and self.date_format:
             raise ValueError(
                 f"{self.name}: date_format applies to date columns only"
             )
+        # 06: Check allowed_values, pattern, and country_names are applied to
+        # only text columns
         if self.kind is not Kind.TEXT and (
             self.allowed_values
             or self.pattern
@@ -98,14 +128,18 @@ class Column:
             raise ValueError(
                 f"{self.name}: allowed_values, pattern and country_names apply to text columns only"
             )
+        # 07: Check in_country_table only applies to country-name columns
         if self.in_country_table and self.country_names is CountryNames.NONE:
             raise ValueError(
                 f"{self.name}: in_country_table applies to country-name columns only"
             )
+        # 08: Check columns with allowed_values is not a country name column
         if self.allowed_values and self.country_names is not CountryNames.NONE:
             raise ValueError(
                 f"{self.name}: a column cannot have both allowed_values and country_names"
             )
+        # 09: Check that regex patterns are not applied to allowed_values or
+        # country names, and that the pattern is valid
         if self.pattern is not None:
             if (
                 self.allowed_values
@@ -120,13 +154,21 @@ class Column:
                 raise ValueError(
                     f"{self.name}: pattern is not a valid regex ({exc})"
                 ) from exc
+        # 10: Check for duplicates in allowed values
         if len(set(self.allowed_values)) != len(self.allowed_values):
             raise ValueError(
                 f"{self.name}: allowed_values contains duplicates"
             )
+        # 11: Check that date formats are valid formats
         if self.date_format:
             _check_date_format(self.name, self.date_format)
 
     @property
     def is_numeric(self) -> bool:
+        """Property to define numeric columns holding counts or amounts.
+
+        Returns:
+            bool: True if numeric, false if not.
+        """
+
         return self.kind in (Kind.COUNT, Kind.AMOUNT)
