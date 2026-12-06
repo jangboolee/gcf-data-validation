@@ -11,7 +11,7 @@ SINGLE = CountryNames.SINGLE
 MULTIPLE = CountryNames.MULTIPLE
 
 PUBLIC_PRIVATE = ("Private", "Public")
-BM_PATTERN = r"\B\.\d{2,}"
+BM_PATTERN = r"B\.\d{2,}"
 
 
 COUNTRY = FileModel(
@@ -105,7 +105,7 @@ ENTITY = FileModel(
             country_names=SINGLE,
             in_country_table=False,
             description="Country of the entity, as a country name. Resolved "
-            "against the ISO 3166 country master by rule V15, and not against "
+            "against the ISO 3166 country master by rule V14, and not against "
             "the country table, since entities can be based in countries that "
             "are not GCF recipients.",
         ),
@@ -294,20 +294,20 @@ READINESS = FileModel(
                 "AFR, AF",
             ),
             description="Region code: AFR, LAC, APAC or ECM. Can contain "
-            "multiple region codes as a comma-separated value. Rule V10 "
+            "multiple region codes as a comma-separated value. Rule V11 "
             "checks that each code maps to one region in the country table.",
         ),
         Column(
             "SIDS",
             BOOLEAN,
             description="TRUE if the country is a Small Island Developing "
-            "State. Rule V08 compares it with the country table.",
+            "State. Rule V10 compares it with the country table.",
         ),
         Column(
             "LDCs",
             BOOLEAN,
             description="TRUE if the country is a Least Developed Country. "
-            "Rule V08 compares it with the country table.",
+            "Rule V10 compares it with the country table.",
         ),
         Column(
             "NAP",
