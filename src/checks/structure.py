@@ -157,7 +157,7 @@ def flags_boolean(t: Tables) -> pd.DataFrame:
 
 
 def controlled_lists(t: Tables) -> pd.DataFrame:
-    """Values must be in the model's expected_values. Blank cells are left to the mandatory-field check."""
+    """Values must be in the model's allowed_values. Blank cells are left to the mandatory-field check."""
     out = []
     for m in REGISTRY:
         df = get_table(t, m)
