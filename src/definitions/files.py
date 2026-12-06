@@ -11,6 +11,7 @@ SINGLE = CountryNames.SINGLE
 MULTIPLE = CountryNames.MULTIPLE
 
 PUBLIC_PRIVATE = ("Private", "Public")
+BM_PATTERN = r"\B\.\d{2,}"
 
 
 COUNTRY = FileModel(
@@ -89,22 +90,24 @@ ENTITY = FileModel(
     "entity.csv",
     key="Entity",
     description=(
-        "One row per accredited entity, with its accreditation attributes and its approved "
-        "funded-activity portfolio."
+        "One row per accredited entity, with its accreditation attributes "
+        "and its approved funded-activity portfolio."
     ),
     columns=(
         Column(
             "Entity",
-            description="Short code of the accredited entity. Primary key; Projects.Entity refers to it.",
+            description="Short code of the accredited entity. Primary key; "
+            "Projects.Entity refers to it.",
         ),
         Column("Name", description="Full name of the entity."),
         Column(
             "Country",
-            description="Country of the entity, as a country name. Resolved against the ISO 3166 "
-            "country master by rule V15, not against the country table: entities can be "
-            "based in countries that are not GCF recipients.",
             country_names=SINGLE,
             in_country_table=False,
+            description="Country of the entity, as a country name. Resolved "
+            "against the ISO 3166 country master by rule V15, and not against "
+            "the country table, since entities can be based in countries that "
+            "are not GCF recipients.",
         ),
         Column(
             "DAE",
@@ -130,11 +133,14 @@ ENTITY = FileModel(
         ),
         Column(
             "BM",
-            description="Board meeting reference (B.nn) recorded against the entity in the export.",
             optional=True,
+            pattern=BM_PATTERN,
+            description="Board meeting reference recorded against "
+            "the entity in the export.",
         ),
         Column(
             "Size",
+            optional=True,
             allowed_values=(
                 "Micro",
                 "Small",
@@ -143,9 +149,8 @@ ENTITY = FileModel(
                 "Medium, Small",
                 "Medium, Small, Micro",
             ),
-            description="Project size category the entity is accredited for. Several categories "
-            "can be listed in one cell, comma-separated.",
-            optional=True,
+            description="Project size category the entity is accredited for. "
+            "Several categories can be listed in one cell, comma-separated.",
         ),
         Column(
             "Sector",
@@ -155,14 +160,15 @@ ENTITY = FileModel(
         Column(
             "# Approved",
             COUNT,
-            description="Number of approved projects of the entity. Reconciled to the projects "
-            "table by entity_reconciliation.",
+            description="Number of approved projects of the entity. "
+            "Reconciled to the projects table by entity_reconciliation.",
         ),
         Column(
             "FA Financing",
             AMOUNT,
-            description="Total funded-activity financing of the entity's approved projects, in USD. "
-            "Reconciled to the projects table by entity_reconciliation.",
+            description="Total funded-activity financing of the entity's "
+            "approved projects, in USD. Reconciled to the projects table by "
+            "entity_reconciliation.",
         ),
     ),
 )
