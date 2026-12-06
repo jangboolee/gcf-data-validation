@@ -5,7 +5,12 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from src.checks.helpers import Tables, concat, table, violations
+from src.checks.helpers import (
+    Tables,
+    concat_violations,
+    create_violations_df,
+    get_table,
+)
 from src.definitions.files import REGISTRY
 
 
@@ -16,7 +21,7 @@ def financing_outliers(t: Tables, z_threshold: float = 3.5) -> pd.DataFrame:
     half of the values are identical the MAD is zero and the check is skipped for that column."""
     out = []
     for m in REGISTRY:
-        df = table(t, m)
+        df = get_table(t, m)
         for col in m.amount_columns:
             num = pd.to_numeric(df[col.name], errors="coerce")
             logv = np.log10(num.where(num > 0))
@@ -26,7 +31,7 @@ def financing_outliers(t: Tables, z_threshold: float = 3.5) -> pd.DataFrame:
                 continue
             z = 0.6745 * (logv - med) / mad
             out.append(
-                violations(
+                create_violations_df(
                     df,
                     z.abs() > z_threshold,
                     m,
@@ -34,4 +39,4 @@ def financing_outliers(t: Tables, z_threshold: float = 3.5) -> pd.DataFrame:
                     f"outlier on log scale (robust z > {z_threshold}); review",
                 )
             )
-    return concat(out)
+    return concat_violations(out)

@@ -10,7 +10,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from src.checks.helpers import Tables, country_pairs, table
+from src.checks.helpers import Tables, country_pairs, get_table
 from src.data_model.file_model import FileModel
 from src.definitions.files import COUNTRY, ENTITY, PROJECT, READINESS
 
@@ -28,14 +28,14 @@ def entity_reconciliation(t: Tables, rel_tol: float = 0.005) -> pd.DataFrame:
 
     rel_tol allows for rounding: the exports show some amounts with three significant digits.
     """
-    p = table(t, PROJECT)
+    p = get_table(t, PROJECT)
     p = p.assign(fa=_num(p["FA Financing"]))
     from_projects = (
         p.groupby("Entity")
         .agg(projects_n=(PROJECT.key, "nunique"), projects_fa=("fa", "sum"))
         .reset_index()
     )
-    e = table(t, ENTITY)
+    e = get_table(t, ENTITY)
     from_entities = pd.DataFrame(
         {
             "Entity": e[ENTITY.key],
@@ -75,7 +75,7 @@ def _country_count_reconciliation(
         .rename(count_name)
         .reset_index()
     )
-    c = table(t, COUNTRY)
+    c = get_table(t, COUNTRY)
     c = c[[COUNTRY.key, "Country Name"]].assign(
         countries_n=_num(c[country_count_col])
     )

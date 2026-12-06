@@ -4,13 +4,13 @@ import pandas as pd
 
 from src.checks.helpers import (
     Tables,
-    concat,
+    concat_violations,
     country_mentions,
-    empty,
+    create_violations_df,
+    get_empty_df,
+    get_table,
     mentions_as_violations,
     readiness_iso,
-    table,
-    violations,
 )
 from src.definitions.files import COUNTRY, ENTITY, PROJECT, READINESS, REGISTRY
 
@@ -19,7 +19,7 @@ def countries_resolve(t: Tables) -> pd.DataFrame:
     """V03. Each country named in a column that declares in_country_table (Projects.Countries,
     Readiness.Country) must resolve to a record of the country table."""
     m = country_mentions(t, REGISTRY)
-    listed = set(table(t, COUNTRY)[COUNTRY.key].dropna())
+    listed = set(get_table(t, COUNTRY)[COUNTRY.key].dropna())
     bad = m[m["in_country_table"] & ~m[COUNTRY.key].isin(listed)]
     return mentions_as_violations(
         bad, "country name does not resolve to a record in the country table"
@@ -27,10 +27,10 @@ def countries_resolve(t: Tables) -> pd.DataFrame:
 
 
 def project_entity_exists(t: Tables) -> pd.DataFrame:
-    p = table(t, PROJECT)
-    return violations(
+    p = get_table(t, PROJECT)
+    return create_violations_df(
         p,
-        ~p["Entity"].isin(table(t, ENTITY)[ENTITY.key]),
+        ~p["Entity"].isin(get_table(t, ENTITY)[ENTITY.key]),
         PROJECT,
         "Entity",
         "entity is not in the entity table",
@@ -48,15 +48,19 @@ def country_names_in_master(t: Tables) -> pd.DataFrame:
 
 
 def flags_match_countries(t: Tables) -> pd.DataFrame:
-    c = table(t, COUNTRY).drop_duplicates(COUNTRY.key).set_index(COUNTRY.key)
-    r = table(t, READINESS)
+    c = (
+        get_table(t, COUNTRY)
+        .drop_duplicates(COUNTRY.key)
+        .set_index(COUNTRY.key)
+    )
+    r = get_table(t, READINESS)
     iso = readiness_iso(t)
     out = []
     for flag in ("SIDS", "LDCs"):
         ref = iso.map(c[flag]).astype("string").str.upper()
         own = r[flag].astype("string").str.upper()
         out.append(
-            violations(
+            create_violations_df(
                 r,
                 ref.notna() & own.notna() & (ref != own),
                 READINESS,
@@ -64,14 +68,14 @@ def flags_match_countries(t: Tables) -> pd.DataFrame:
                 "flag differs from the country table",
             )
         )
-    return concat(out)
+    return concat_violations(out)
 
 
 def ref_prefix_matches_country(t: Tables) -> pd.DataFrame:
-    r = table(t, READINESS)
+    r = get_table(t, READINESS)
     iso = readiness_iso(t)
     prefix = r["Ref #"].astype("string").str[:3]
-    return violations(
+    return create_violations_df(
         r,
         iso.notna() & (prefix != iso),
         READINESS,
@@ -82,10 +86,14 @@ def ref_prefix_matches_country(t: Tables) -> pd.DataFrame:
 
 def region_crosswalk(t: Tables) -> pd.DataFrame:
     """Readiness region code -> country-table Region, with counts. Useful for the data dictionary."""
-    c = table(t, COUNTRY).drop_duplicates(COUNTRY.key).set_index(COUNTRY.key)
+    c = (
+        get_table(t, COUNTRY)
+        .drop_duplicates(COUNTRY.key)
+        .set_index(COUNTRY.key)
+    )
     df = pd.DataFrame(
         {
-            "code": table(t, READINESS)["Region"],
+            "code": get_table(t, READINESS)["Region"],
             "region": readiness_iso(t).map(c["Region"]),
         }
     ).dropna()
@@ -96,18 +104,22 @@ def region_crosswalk(t: Tables) -> pd.DataFrame:
 
 def region_coding_consistent(t: Tables) -> pd.DataFrame:
     """Each readiness region code should map to a single country-table Region name."""
-    c = table(t, COUNTRY).drop_duplicates(COUNTRY.key).set_index(COUNTRY.key)
-    r = table(t, READINESS)
+    c = (
+        get_table(t, COUNTRY)
+        .drop_duplicates(COUNTRY.key)
+        .set_index(COUNTRY.key)
+    )
+    r = get_table(t, READINESS)
     df = pd.DataFrame(
         {"code": r["Region"], "region": readiness_iso(t).map(c["Region"])}
     )
     known = df.dropna()
     if known.empty:
-        return empty()
+        return get_empty_df()
     modal = known.groupby("code")["region"].agg(lambda s: s.mode().iloc[0])
     expected = df["code"].map(modal)
     bad = expected.notna() & df["region"].notna() & (expected != df["region"])
-    return violations(
+    return create_violations_df(
         r,
         bad,
         READINESS,

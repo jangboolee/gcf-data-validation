@@ -1,17 +1,8 @@
-"""Classify every country by its link to the GCF: recipient, entity host, both or neither.
-
-A country is a *recipient* if the country table records readiness (# RP) or funded-activity
-(# FA) activity for it. Being listed in the country table without any activity does not count
-(10 such countries exist, among them the one marked Non-Eligible). A country *hosts an entity* if
-at least one accredited entity's Country resolves to it in the ISO 3166 master. The two overlap, so
-they are separate flags; ``role`` is the combination, for filtering.
-"""
-
 from __future__ import annotations
 
 import pandas as pd
 
-from src.checks.helpers import Tables, fold_country, master_lookup, table
+from src.checks.helpers import Tables, fold_country, get_table, master_lookup
 from src.definitions.files import COUNTRY, ENTITY, MASTER
 
 BOTH = "recipient and entity host"
@@ -47,10 +38,10 @@ def _role(recipient: bool, hosts_entity: bool, in_country_table: bool) -> str:
 def country_roles(t: Tables) -> pd.DataFrame:
     """One row per country in the master or the country table. Entities whose country does not
     resolve are left out of the counts (rule V15 reports them)."""
-    master = table(t, MASTER)[[MASTER.key, "Country Name"]].rename(
+    master = get_table(t, MASTER)[[MASTER.key, "Country Name"]].rename(
         columns={"Country Name": "master_name"}
     )
-    c = table(t, COUNTRY)
+    c = get_table(t, COUNTRY)
     gcf = pd.DataFrame(
         {
             COUNTRY.key: c[COUNTRY.key],
@@ -65,7 +56,7 @@ def country_roles(t: Tables) -> pd.DataFrame:
 
     lookup = master_lookup(t)
     hosts = (
-        table(t, ENTITY)["Country"]
+        get_table(t, ENTITY)["Country"]
         .map(fold_country)
         .map(lookup)
         .dropna()
