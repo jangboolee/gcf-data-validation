@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.checks.helpers import Tables, empty, table
+from src.checks.helpers import Tables, get_empty_df, get_table
 from src.checks.references import region_crosswalk
 from src.country_roles import country_roles
 from src.data_model.rule import Rule
@@ -43,7 +43,7 @@ def run_validation_rules(
                 "files": ", ".join(m.file_name for m in rule.tables),
                 "description": rule.description,
                 "rows_checked": int(
-                    sum(len(table(tables, m)) for m in rule.tables)
+                    sum(len(get_table(tables, m)) for m in rule.tables)
                 ),
                 "violations": len(v),
                 "records_affected": int(
@@ -54,7 +54,9 @@ def run_validation_rules(
         if rule.halt_on_violation and len(v):
             halted = True
             break
-    violations = pd.concat(frames, ignore_index=True) if frames else empty()
+    violations = (
+        pd.concat(frames, ignore_index=True) if frames else get_empty_df()
+    )
     summary = pd.DataFrame(rows).sort_values("rule_id", ignore_index=True)
     return violations, summary, halted
 
