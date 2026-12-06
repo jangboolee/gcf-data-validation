@@ -1,20 +1,20 @@
 table,column,position,kind,key,required,format,allowed_values,description
 country,ISO3,1,text,primary,TRUE,pattern [A-Z]{3},,ISO 3166-1 alpha-3 country code. Primary key.
-country,Country Name,2,text,,TRUE,text,,Country name as used in the GCF exports. Projects and Readiness refer to countries by this name; rule V03 resolves it to the ISO3.
+country,Country Name,2,text,,TRUE,text,,Country name as used in the GCF exports. It is also the authority for GCF's own spellings: names the master cannot match (for example Naoero and Vatican City) resolve through this column.
 country,Region,3,text,,TRUE,text,"Asia and the Pacific | Eastern Europe, Central Asia, and the Middle East | Africa | Latin America and the Caribbean | Non-Eligible",GCF regional grouping of the country.
-country,SIDS,4,boolean,,TRUE,TRUE or FALSE,,TRUE if the country is a Small Island Developing State.
+country,SIDS,4,boolean,,TRUE,TRUE or FALSE,,True if the country is a Small Island Developing State.
 country,LDCs,5,boolean,,TRUE,TRUE or FALSE,,TRUE if the country is a Least Developed Country.
 country,# RP,6,count,,TRUE,number >= 0,,Number of readiness (RP) activities listing the country; a regional activity counts once for each country it lists. Reconciled to the readiness table by readiness_reconciliation.
 country,# FA,7,count,,TRUE,number >= 0,,Number of funded activities (FA) listing the country. Reconciled to the projects table by country_reconciliation.
-country,RP Financing $,8,amount,,TRUE,number >= 0,,"Readiness financing attributed to the country, in USD. How a regional activity's financing is split across its countries is not documented here."
-country,FA Financing $,9,amount,,TRUE,number >= 0,,"Funded-activity financing attributed to the country, in USD. How a multi-country project is split across its countries is not documented here."
+country,RP Financing $,8,amount,,TRUE,number >= 0,,"Readiness financing attributed to the country, in USD. How a regional activity's financing is split across its countries is not documented."
+country,FA Financing $,9,amount,,TRUE,number >= 0,,"Funded-activity financing attributed to the country, in USD. How a multi-country project is split across its countries is not documented."
 entity,Entity,1,text,primary,TRUE,text,,Short code of the accredited entity. Primary key; Projects.Entity refers to it.
 entity,Name,2,text,,TRUE,text,,Full name of the entity.
-entity,Country,3,text,,TRUE,country name,,"Country of the entity, as a country name. Resolved against the ISO 3166 country master by rule V15, not against the country table: entities can be based in countries that are not GCF recipients."
+entity,Country,3,text,,TRUE,country name,,"Country of the entity, as a country name. Resolved against the ISO 3166 country master by rule V15, and not against the country table, since entities can be based in countries that are not GCF recipients."
 entity,DAE,4,boolean,,TRUE,TRUE or FALSE,,TRUE if the entity is a direct access entity.
 entity,Type,5,text,,TRUE,text,Regional | National | International,Geographic scope of the entity.
 entity,Stage,6,text,,TRUE,text,AMA 1st Draft Sent | Terms and conditions accepted | Update AE Decisions | Effectiveness | Execution | Accredited,Stage of the entity in the GCF accreditation process.
-entity,BM,7,text,,FALSE,text,,Board meeting reference (B.nn) recorded against the entity in the export.
+entity,BM,7,text,,FALSE,"pattern \B\.\d{2,}",,Board meeting reference recorded against the entity in the export.
 entity,Size,8,text,,FALSE,text,"Micro | Small | Medium | Large | Medium, Small | Medium, Small, Micro","Project size category the entity is accredited for. Several categories can be listed in one cell, comma-separated."
 entity,Sector,9,text,,TRUE,text,Private | Public,Whether the entity is public or private.
 entity,# Approved,10,count,,TRUE,number >= 0,,Number of approved projects of the entity. Reconciled to the projects table by entity_reconciliation.
@@ -26,26 +26,26 @@ iso3166_countries,Common Name,4,text,,FALSE,text,,"Common name, where it differs
 iso3166_countries,Source,5,text,,TRUE,text,,Where the list comes from.
 iso3166_countries,Source Version,6,text,,TRUE,text,,Version of the source the list was built from.
 iso3166_countries,Retrieved,7,date,,TRUE,%Y-%m-%d,,Date the list was built from the source.
-project,Ref #,1,text,primary,TRUE,"pattern [A-Z]{2,3}\d{3}",,"Funding proposal reference, 'FP' plus a sequence number (FP005). Primary key."
+project,Ref #,1,text,primary,TRUE,"pattern [A-Z]{2,3}\d{3}",,Funding proposal reference key. Primary key.
 project,Modality,2,text,,TRUE,text,PAP | SAP,Approval modality: PAP or SAP.
 project,Project Name,3,text,,TRUE,text,,Title of the project or programme.
 project,Entity,4,text,,TRUE,text,,Code of the accredited entity that submitted it. Must exist in Entities.Entity.
 project,Countries,5,text,,TRUE,comma-separated country names,,"Countries of the project, as comma-separated country names. Each name must resolve to an ISO3 in the country table."
-project,BM,6,text,,TRUE,text,,Board meeting (B.nn) at which the project was approved.
+project,BM,6,text,,TRUE,"pattern \B\.\d{2,}",,Board meeting at which the project was approved.
 project,Sector,7,text,,TRUE,text,Private | Public,Whether the project is public or private sector.
-project,Theme,8,text,,TRUE,text,Cross-cutting | Mitigation | Adaptation,"Result-area theme: Adaptation, Mitigation or Cross-cutting."
-project,Project Size,9,text,,TRUE,text,Micro | Small | Medium | Large,"Project size category: Micro, Small, Medium or Large."
-project,ESS Category,10,text,,TRUE,text,Category A | Category B | Category C | Intermediation 1 | Intermediation 2 | Intermediation 3,"Environmental and social safeguards category: Category A, B or C, or Intermediation 1, 2 or 3."
+project,Theme,8,text,,TRUE,text,Cross-cutting | Mitigation | Adaptation,Theme of the project's result area.
+project,Project Size,9,text,,TRUE,text,Micro | Small | Medium | Large,Project size category.
+project,ESS Category,10,text,,TRUE,text,Category A | Category B | Category C | Intermediation 1 | Intermediation 2 | Intermediation 3,Environmental and social safeguards category.
 project,FA Financing,11,amount,,TRUE,number >= 0,,"GCF financing approved for the project, in USD."
 readiness,Ref #,1,text,reference,FALSE,text,,Readiness reference
-readiness,Activity,2,text,,FALSE,text,,Type of readiness activity.
+readiness,Activity,2,text,,FALSE,text,"Adaptation Planning | Strategic Framework (SF) | Support for direct access entities (ES) | NDA Strengthening, including country programming (SP, NDA, CP)",Type of readiness activity.
 readiness,Project Title,3,text,,TRUE,text,,Title of the readiness activity.
-readiness,Country,4,text,,TRUE,comma-separated country names,,"Countries of the activity, as comma-separated country names: a regional activity lists several. Each name must resolve to an ISO3 in the country table."
+readiness,Country,4,text,,FALSE,comma-separated country names,,"Countries of the activity, as comma-separated country names: a regional activity lists several. Each name must resolve to an ISO3 in the country table."
 readiness,Delivery Partner,5,text,,FALSE,text,,"Organisation delivering the activity, as a code."
-readiness,Region,6,text,,TRUE,text,"AFR | LAC | APAC | ECM | LAC, LAC | APAC, AP | AFR, AF","Region code: AFR, LAC, APAC or ECM. The malformed variants 'LAC, LAC', 'APAC, AP' and 'AFR, AF' occur in the export and are accepted. Rule V10 checks that each code maps to one region in the country table."
+readiness,Region,6,text,,TRUE,text,"AFR | LAC | APAC | ECM | LAC, LAC | APAC, AP | AFR, AF","Region code: AFR, LAC, APAC or ECM. Can contain multiple region codes as a comma-separated value. Rule V10 checks that each code maps to one region in the country table."
 readiness,SIDS,7,boolean,,TRUE,TRUE or FALSE,,TRUE if the country is a Small Island Developing State. Rule V08 compares it with the country table.
 readiness,LDCs,8,boolean,,TRUE,TRUE or FALSE,,TRUE if the country is a Least Developed Country. Rule V08 compares it with the country table.
 readiness,NAP,9,boolean,,TRUE,TRUE or FALSE,,TRUE if the activity supports a National Adaptation Plan.
 readiness,Status,10,text,,TRUE,text,Closed | Cancelled | Disbursed | In Legal Processing | Legal Agreement Effective,Status of the activity.
-readiness,Approved Date,11,date,,TRUE,"%b %d, %Y",,"Date the activity was approved, for example May 1, 2015. Must not be in the future."
+readiness,Approved Date,11,date,,TRUE,"%b %d, %Y",,Date the activity was approved. Must not be in the future.
 readiness,Financing,12,amount,,TRUE,number >= 0,,"Readiness financing approved for the activity, in USD."
