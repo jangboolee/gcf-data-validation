@@ -1,11 +1,3 @@
-"""The rule registry: one Rule instance per validation rule.
-
-IDs are frozen: never renumber or reuse one. To stop using a rule set ``active=False``.
-RULES is in execution order, which is not the same as ID order (V13, the schema check, runs
-first and halts the run if it fails). The catalogue (docs/validation_rules.csv) is generated
-from this file by ``python -m src.rule_catalogue``; do not edit the CSV by hand.
-"""
-
 from src.checks import outliers, references, structure
 from src.data_model.rule import Rule, Tier
 from src.definitions.files import COUNTRY, ENTITY, PROJECT, READINESS, REGISTRY
@@ -29,22 +21,24 @@ RULES: tuple[Rule, ...] = (
     Rule(
         "V14",
         Tier.BLOCKING,
-        (PROJECT, COUNTRY, READINESS),
-        "Identifier formats are valid (FP###, ISO3, XXX-RS-###)",
+        (PROJECT, COUNTRY),
+        "Identifier formats are valid.",
         structure.formats_valid,
     ),
     Rule(
         "V02",
         Tier.BLOCKING,
         REGISTRY,
-        "Numeric fields (amounts and counts) are numeric, non-negative and stored at full precision",
+        "Numeric fields (amounts and counts) are numeric, non-negative and "
+        "stored at full precision",
         structure.numeric_fields_valid,
     ),
     Rule(
         "V03",
         Tier.BLOCKING,
         (PROJECT, READINESS),
-        "Every country in Project.Countries and Readiness.Country resolves to a record in the country table",
+        "Every country in Project.Countries and Readiness.Country resolves to "
+        "a record in the country table",
         references.countries_resolve,
     ),
     Rule(
@@ -72,7 +66,7 @@ RULES: tuple[Rule, ...] = (
         "V07",
         Tier.BLOCKING,
         REGISTRY,
-        "Controlled lists (Sector, Theme, Status, Modality, ESS Category, Project Size) contain only known values",
+        "Controlled lists contain only known values",
         structure.controlled_lists,
     ),
     Rule(
@@ -100,7 +94,7 @@ RULES: tuple[Rule, ...] = (
         "V11",
         Tier.ADVISORY,
         REGISTRY,
-        "Mandatory fields such as Entities.BM are populated",
+        "Mandatory fields are fully populated",
         structure.required_fields_populated,
     ),
     Rule(
@@ -114,7 +108,8 @@ RULES: tuple[Rule, ...] = (
         "V15",
         Tier.ADVISORY,
         (ENTITY,),
-        "Every country name, in every country-name column, resolves to a country in the ISO 3166 master",
+        "Every country name in every country-name column resolves to a country "
+        "in the ISO 3166 master",
         references.country_names_in_master,
         source="reference/iso3166_countries.csv",
     ),
@@ -122,7 +117,7 @@ RULES: tuple[Rule, ...] = (
         "V16",
         Tier.ADVISORY,
         REGISTRY,
-        "No row is identical to another row in every column (readiness has no primary key)",
+        "No row is identical to another row in every column",
         structure.duplicate_rows,
     ),
 )
