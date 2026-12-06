@@ -5,13 +5,13 @@ V03,blocking,"project, readiness",Every country in Project.Countries and Readine
 V04,blocking,project,Projects.Entity exists in Entities.Entity,active,,src.checks.references.project_entity_exists
 V05,blocking,readiness,Approved Date parses to a valid date and is not in the future,active,,src.checks.structure.approved_date_valid
 V06,blocking,"country, entity, readiness","Flags (SIDS, LDCs, DAE, NAP) are TRUE or FALSE",active,,src.checks.structure.flags_boolean
-V07,blocking,"country, entity, project, readiness","Controlled lists (Sector, Theme, Status, Modality, ESS Category, Project Size) contain only known values",active,,src.checks.structure.controlled_lists
+V07,blocking,"country, entity, project, readiness",Controlled lists contain only known values,active,,src.checks.structure.controlled_lists
 V08,advisory,readiness,Readiness SIDS and LDCs flags match Countries,active,,src.checks.references.flags_match_countries
 V09,advisory,readiness,Readiness Ref # prefix matches the activity's country,active,,src.checks.references.ref_prefix_matches_country
 V10,advisory,readiness,Region coding is consistent across tables,active,,src.checks.references.region_coding_consistent
-V11,advisory,"country, entity, project, readiness",Mandatory fields such as Entities.BM are populated,active,,src.checks.structure.required_fields_populated
+V11,advisory,"country, entity, project, readiness",Mandatory fields are fully populated,active,,src.checks.structure.required_fields_populated
 V12,advisory,"country, entity, project, readiness",Financing outliers on a log scale are flagged for review,active,,src.checks.outliers.financing_outliers
 V13,blocking,"country, entity, project, readiness",Expected columns are present in every file (the run stops if not),active,,src.checks.structure.expected_columns_present
-V14,blocking,"country, project, readiness","Identifier formats are valid (FP###, ISO3, XXX-RS-###)",active,,src.checks.structure.formats_valid
-V15,advisory,entity,"Every country name, in every country-name column, resolves to a country in the ISO 3166 master",active,reference/iso3166_countries.csv,src.checks.references.country_names_in_master
-V16,advisory,"country, entity, project, readiness",No row is identical to another row in every column (readiness has no primary key),active,,src.checks.structure.duplicate_rows
+V14,blocking,"country, project",Identifier formats are valid.,active,,src.checks.structure.formats_valid
+V15,advisory,entity,Every country name in every country-name column resolves to a country in the ISO 3166 master,active,reference/iso3166_countries.csv,src.checks.references.country_names_in_master
+V16,advisory,"country, entity, project, readiness",No row is identical to another row in every column,active,,src.checks.structure.duplicate_rows

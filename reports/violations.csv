@@ -1,130 +1,572 @@
 snapshot_date,rule_id,tier,table,row,key,field,value,message
-2026-12-05,V04,blocking,project.csv,68,FP263,Entity,Mirova,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,71,FP293,Entity,Clarmondial,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,72,FP302,Entity,EcoEnterprises,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,74,FP296,Entity,Navis,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,75,FP301,Entity,SIM,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,76,FP285,Entity,GEF LatAm,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,77,FP287,Entity,Novastar,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,79,FP286,Entity,Mandala,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,81,FP328,Entity,FiM,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,82,FP297,Entity,CC GSH,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,83,FP319,Entity,Enyorra,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,84,FP327,Entity,eB Capital,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,94,FP041,Entity,KfW,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,111,FP004,Entity,KfW,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,213,FP122,Entity,KfW,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,349,FP257,Entity,AGRA,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,352,SAP045,Entity,OAF,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,370,SAP067,Entity,MoFNP_ZMB,entity is not in the entity table
-2026-12-05,V04,blocking,project.csv,372,FP311,Entity,MINEPAT,entity is not in the entity table
-2026-12-05,V09,advisory,readiness.csv,7,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,8,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,9,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,10,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,11,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,12,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,17,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,23,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,38,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,39,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,40,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,41,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,42,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,46,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,52,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,63,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,70,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,92,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,93,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,94,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,97,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,115,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,116,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,117,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,124,MLY-RS-001,Ref #,MLY-RS-001,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,130,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,132,ESS Gender Roster,Ref #,ESS Gender Roster,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,137,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,183,PWC,Ref #,PWC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,184,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,199,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,200,ESS Gender roster,Ref #,ESS Gender roster,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,207,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,212,MLY-RS-002,Ref #,MLY-RS-002,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,243,ESS Gender Roster,Ref #,ESS Gender Roster,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,247,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,248,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,250,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,256,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,257,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,296,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,409,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,410,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,452,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,453,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,461,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,489,MLY-RS-003,Ref #,MLY-RS-003,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,509,ESSG Pre-accreditation support (roster firms),Ref #,ESSG Pre-accreditation support (roster firms),Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,522,ESSG Pre-accreditation support (roster firms),Ref #,ESSG Pre-accreditation support (roster firms),Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,593,DAE-RS-001,Ref #,DAE-RS-001,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,626,DAE-RS-002,Ref #,DAE-RS-002,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,630,DAE-RS-003,Ref #,DAE-RS-003,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,649,DAE-RS-004,Ref #,DAE-RS-004,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,652,DAE-RS-006,Ref #,DAE-RS-006,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,653,DAE-RS-005,Ref #,DAE-RS-005,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,673,DAE-RS-007,Ref #,DAE-RS-007,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,702,DAE-RS-010,Ref #,DAE-RS-010,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,703,DAE-RS-009,Ref #,DAE-RS-009,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,707,DAE-RS-011,Ref #,DAE-RS-011,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,719,DAE-RS-013,Ref #,DAE-RS-013,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,720,DAE-RS-012,Ref #,DAE-RS-012,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,741,DAE-RS-014,Ref #,DAE-RS-014,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,761,DAE-RS-015,Ref #,DAE-RS-015,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V09,advisory,readiness.csv,799,MLY-RS-004,Ref #,MLY-RS-004,Ref # prefix does not match the ISO3 of the country
-2026-12-05,V11,advisory,readiness.csv,677,DAE-RS-008,Country,,required field is empty
-2026-12-05,V12,advisory,project.csv,200,SAP003,FA Financing,2320388,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,14,BRB,RP Financing $,1417090,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,39,PRK,RP Financing $,752090,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,102,NIU,RP Financing $,1339759,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,113,KOR,RP Financing $,50000,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,118,WSM,RP Financing $,1034409,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,130,SSD,RP Financing $,600176,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,country.csv,12,BHR,FA Financing $,2320388,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,20,SLV-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,30,PHL-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,35,KEN-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,37,SWZ-RS-001,Financing,968.26,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,54,MUS-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,72,BRB-RS-001,Financing,56,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,85,CHL-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,93,PwC,Financing,32998.88,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,94,PwC,Financing,34573.32,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,115,PwC,Financing,30209,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,116,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,117,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,120,ARG-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,132,ESS Gender Roster,Financing,24608,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,137,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,161,KNA-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,183,PWC,Financing,33915,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,213,YEM-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,257,PwC,Financing,34409,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,345,HND-RS-005,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,370,MMR-RS-005,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,409,PwC,Financing,27915,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,410,PwC,Financing,34409,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,429,SLE-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,445,MMR-RS-007,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,452,PwC,Financing,33307,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,461,PwC,Financing,33415,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,489,MLY-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,520,VNM-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,557,AZE-RS-004,Financing,1,outlier on log scale (robust z > 3.5); review
-2026-12-05,V12,advisory,readiness.csv,710,AFR-RS-007,Financing,27834.59,outlier on log scale (robust z > 3.5); review
-2026-12-05,V16,advisory,readiness.csv,8,PwC,(row),,row is identical to another row in every column
-2026-12-05,V16,advisory,readiness.csv,10,PwC,(row),,row is identical to another row in every column
-2026-12-05,V16,advisory,readiness.csv,11,PwC,(row),,row is identical to another row in every column
-2026-12-05,V16,advisory,readiness.csv,12,PwC,(row),,row is identical to another row in every column
-2026-12-05,V16,advisory,readiness.csv,39,PwC,(row),,row is identical to another row in every column
-2026-12-05,V16,advisory,readiness.csv,40,PwC,(row),,row is identical to another row in every column
+2026-12-06,V14,blocking,project.csv,2,FP005,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,3,FP017,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,4,FP026,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,5,FP025,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,6,FP027,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,7,FP028,BM,B.15,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,8,FP099,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,9,FP047,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,10,FP039,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,11,FP048,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,12,FP078,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,13,FP149,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,14,FP046,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,15,FP114,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,16,FP097,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,17,FP140,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,18,FP080,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,19,FP095,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,20,FP106,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,21,FP098,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,22,FP152,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,23,FP081,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,24,FP128,BM,B.25,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,25,FP115,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,26,SAP004,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,27,FP153,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,28,FP096,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,29,FP105,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,30,FP150,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,31,FP198,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,32,FP168,BM,B.29,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,33,FP230,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,34,FP186,BM,B.32,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,35,SAP024,BM,B.32,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,36,FP180,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,37,FP231,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,38,FP148,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,39,FP181,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,40,FP164,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,41,FP196,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,42,FP179,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,43,FP151,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,44,FP240,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,45,FP178,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,46,FP190,BM,B.33,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,47,FP197,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,48,FP262,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,49,FP241,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,50,FP205,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,51,FP212,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,52,FP228,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,53,FP223,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,54,FP220,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,55,FP242,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,56,FP210,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,57,FP213,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,58,FP211,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,59,FP224,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,60,FP229,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,61,FP222,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,62,FP292,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,63,FP276,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,64,SAP037,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,65,FP254,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,66,SAP047,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,67,FP288,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,68,FP263,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,69,FP253,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,70,FP252,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,71,FP293,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,72,FP302,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,73,FP277,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,74,FP296,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,75,FP301,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,76,FP285,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,77,FP287,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,78,SAP064,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,79,FP286,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,80,FP275,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,81,FP328,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,82,FP297,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,83,FP319,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,84,FP327,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,85,FP307,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,86,FP326,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,87,FP314,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,88,FP320,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,89,FP008,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,90,FP003,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,91,FP040,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,92,FP063,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,93,FP009,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,94,FP041,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,95,FP001,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,96,FP010,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,97,FP002,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,98,FP007,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,99,FP018,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,100,FP019,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,101,FP069,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,102,FP073,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,103,FP033,BM,B.15,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,104,FP011,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,105,FP012,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,106,FP020,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,107,FP013,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,108,FP034,BM,B.15,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,109,FP035,BM,B.15,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,110,FP014,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,111,FP004,BM,B.11,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,112,FP021,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,113,FP042,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,114,FP015,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,115,SAP009,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,116,FP016,BM,B.13,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,117,FP074,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,118,FP071,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,119,FP086,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,120,FP043,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,121,FP022,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,122,FP023,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,123,FP139,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,124,FP060,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,125,FP059,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,126,SAP002,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,127,FP049,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,128,FP160,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,129,FP036,BM,B.15,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,130,FP072,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,131,FP094,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,132,FP044,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,133,FP024,BM,B.14,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,134,FP061,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,135,FP053,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,136,FP050,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,137,FP037,BM,B.15,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,138,FP141,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,139,FP170,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,140,FP127,BM,B.25,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,141,FP045,BM,B.16,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,142,FP129,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,143,FP067,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,144,FP175,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,145,FP068,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,146,FP051,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,147,FP113,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,148,FP070,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,149,FP087,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,150,FP066,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,151,FP084,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,152,FP062,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,153,FP056,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,154,FP052,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,155,FP090,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,156,FP137,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,157,FP076,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,158,FP107,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,159,FP234,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,160,FP118,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,161,FP077,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,162,FP092,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,163,FP075,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,164,FP058,BM,B.18,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,165,FP064,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,166,FP109,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,167,FP265,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,168,FP206,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,169,FP111,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,170,FP101,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,171,FP102,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,172,FP116,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,173,FP158,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,174,FP089,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,175,FP133,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,176,FP085,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,177,FP119,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,178,FP187,BM,B.33,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,179,FP143,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,180,FP091,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,181,FP125,BM,B.25,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,182,FP208,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,183,SAP001,BM,B.19,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,184,SAP005,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,185,SAP006,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,186,SAP008,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,187,FP188,BM,B.33,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,188,FP272,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,189,FP108,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,190,SAP034,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,191,SAP007,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,192,FP131,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,193,FP136,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,194,FP083,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,195,SAP014,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,196,FP103,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,197,FP219,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,198,FP227,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,199,FP157,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,200,SAP003,BM,B.21,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,201,FP082,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,202,FP201,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,203,FP155,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,204,SAP031,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,205,FP110,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,206,FP112,BM,B.23,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,207,SAP062,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,208,FP124,BM,B.25,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,209,FP117,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,210,FP135,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,211,FP310,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,212,FP312,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,213,FP122,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,214,FP132,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,215,FP100,BM,B.22,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,216,FP161,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,217,FP165,BM,B.29,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,218,SAP043,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,219,SAP011,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,220,SAP019,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,221,FP245,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,222,FP182,BM,B.31,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,223,FP147,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,224,FP192,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,225,FP145,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,226,FP126,BM,B.25,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,227,SAP012,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,228,SAP017,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,229,FP162,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,230,FP300,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,231,FP217,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,232,SAP046,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,233,FP174,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,234,SAP010,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,235,SAP060,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,236,FP166,BM,B.29,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,237,FP120,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,238,FP167,BM,B.29,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,239,SAP021,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,240,SAP020,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,241,FP191,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,242,FP218,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,243,FP130,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,244,FP185,BM,B.32,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,245,FP216,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,246,SAP035,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,247,FP121,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,248,FP138,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,249,SAP039,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,250,FP259,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,251,FP266,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,252,FP169,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,253,SAP022,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,254,SAP025,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,255,SAP044,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,256,FP134,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,257,FP207,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,258,SAP015,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,259,FP171,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,260,SAP026,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,261,FP267,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,262,FP295,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,263,SAP023,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,264,FP154,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,265,FP203,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,266,FP209,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,267,FP142,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,268,FP172,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,269,FP199,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,270,FP144,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,271,FP202,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,272,FP273,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,273,FP176,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,274,FP159,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,275,FP299,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,276,SAP018,BM,B.27,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,277,SAP050,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,278,SAP051,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,279,FP184,BM,B.32,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,280,SAP055,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,281,SAP032,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,282,FP194,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,283,FP268,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,284,FP247,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,285,FP163,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,286,FP193,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,287,FP156,BM,B.28,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,288,FP177,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,289,FP237,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,290,FP243,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,291,FP189,BM,B.33,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,292,FP183,BM,B.31,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,293,SAP040,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,294,FP215,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,295,FP250,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,296,FP294,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,297,FP282,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,298,FP173,BM,B.30,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,299,FP249,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,300,FP225,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,301,SAP058,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,302,SAP028,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,303,FP316,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,304,SAP027,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,305,FP248,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,306,SAP053,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,307,FP232,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,308,FP226,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,309,FP204,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,310,SAP029,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,311,FP195,BM,B.34,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,312,SAP049,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,313,FP233,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,314,SAP041,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,315,FP214,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,316,SAP036,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,317,FP238,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,318,FP236,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,319,FP200,BM,B.35,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,320,SAP030,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,321,SAP048,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,322,FP260,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,323,FP244,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,324,SAP059,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,325,FP256,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,326,FP239,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,327,FP306,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,328,FP255,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,329,FP280,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,330,SAP033,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,331,SAP042,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,332,SAP061,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,333,SAP070,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,334,FP278,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,335,SAP071,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,336,SAP038,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,337,FP317,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,338,FP261,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,339,SAP056,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,340,FP270,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,341,FP304,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,342,FP235,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,343,FP246,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,344,FP269,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,345,FP274,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,346,FP258,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,347,FP281,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,348,SAP073,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,349,FP257,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,350,SAP068,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,351,FP305,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,352,SAP045,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,353,FP323,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,354,FP271,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,355,SAP057,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,356,FP289,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,357,FP251,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,358,SAP069,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,359,FP283,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,360,SAP063,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,361,FP284,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,362,FP279,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,363,FP291,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,364,FP290,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,365,FP298,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,366,FP313,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,367,FP322,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,368,FP303,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,369,SAP066,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,370,SAP067,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,371,FP309,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,372,FP311,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,373,FP308,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,374,SAP072,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,375,SAP074,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,376,FP325,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,377,FP324,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,378,FP315,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,379,FP318,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,project.csv,380,FP321,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,7,ADPC,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,10,AFD,BM,B.36,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,12,AFoCO,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,14,APIA,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,18,Banco Promerica CR,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,20,BANOBRAS,BM,B.38,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,22,BCP,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,23,BDE_Ecuador,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,25,BIDV,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,28,BNI,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,31,BoB,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,38,CARE USA,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,40,CDB,BM,B.40,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,44,CE,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,46,CFM,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,48,CI,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,52,COFIDE,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,55,CRS_USCCB,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,59,DBK,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,60,DBN_Namibia,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,66,DFC,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,68,DOE_ATG,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,72,EFF,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,73,EGH Plc,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,76,Eldik_Bank_OJSC,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,77,EMA,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,80,FAO,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,86,FMCN,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,95,GIIF,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,97,Helvetas,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,105,IFAD,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,108,InfraCredit,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,110,IOM,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,114,JICA,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,115,JRF,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,119,Karandaaz,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,130,MDLF,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,132,MFC,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,134,MFEM_VUT,BM,B.43,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,135,MFLC,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,137,MOF_ETH,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,138,MUFG_Bank,BM,B.37,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,145,NEMC,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,148,NSIA,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,150,OECS,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,153,PCA,BM,B.26,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,154,PeopleInNeed,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,155,PIA,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,156,PKSF,BM,B.39,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,159,PTIIF,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,163,SCA,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,164,SCB,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,167,SLDB,BM,B.42,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,168,SMBC,BM,B.29,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,171,TDB,BM,B.41,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,173,TDF,BM,B.45,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,177,Triple Jump,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,181,UNESCO,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,182,UN-Habitat,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,186,WFP,BM,B.33,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,187,WHO,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,189,WVA,BM,B.44,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,192,XSML,BM,B.46,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V14,blocking,entity.csv,193,YesBank,BM,B.24,"value does not match pattern \B\.\d{2,}"
+2026-12-06,V04,blocking,project.csv,68,FP263,Entity,Mirova,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,71,FP293,Entity,Clarmondial,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,72,FP302,Entity,EcoEnterprises,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,74,FP296,Entity,Navis,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,75,FP301,Entity,SIM,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,76,FP285,Entity,GEF LatAm,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,77,FP287,Entity,Novastar,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,79,FP286,Entity,Mandala,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,81,FP328,Entity,FiM,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,82,FP297,Entity,CC GSH,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,83,FP319,Entity,Enyorra,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,84,FP327,Entity,eB Capital,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,94,FP041,Entity,KfW,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,111,FP004,Entity,KfW,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,213,FP122,Entity,KfW,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,349,FP257,Entity,AGRA,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,352,SAP045,Entity,OAF,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,370,SAP067,Entity,MoFNP_ZMB,entity is not in the entity table
+2026-12-06,V04,blocking,project.csv,372,FP311,Entity,MINEPAT,entity is not in the entity table
+2026-12-06,V09,advisory,readiness.csv,7,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,8,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,9,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,10,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,11,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,12,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,17,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,23,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,38,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,39,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,40,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,41,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,42,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,46,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,52,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,63,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,70,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,92,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,93,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,94,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,97,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,115,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,116,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,117,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,124,MLY-RS-001,Ref #,MLY-RS-001,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,130,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,132,ESS Gender Roster,Ref #,ESS Gender Roster,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,137,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,183,PWC,Ref #,PWC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,184,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,199,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,200,ESS Gender roster,Ref #,ESS Gender roster,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,207,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,212,MLY-RS-002,Ref #,MLY-RS-002,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,243,ESS Gender Roster,Ref #,ESS Gender Roster,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,247,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,248,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,250,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,256,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,257,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,296,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,409,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,410,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,452,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,453,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,461,PwC,Ref #,PwC,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,489,MLY-RS-003,Ref #,MLY-RS-003,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,509,ESSG Pre-accreditation support (roster firms),Ref #,ESSG Pre-accreditation support (roster firms),Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,522,ESSG Pre-accreditation support (roster firms),Ref #,ESSG Pre-accreditation support (roster firms),Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,593,DAE-RS-001,Ref #,DAE-RS-001,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,626,DAE-RS-002,Ref #,DAE-RS-002,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,630,DAE-RS-003,Ref #,DAE-RS-003,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,649,DAE-RS-004,Ref #,DAE-RS-004,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,652,DAE-RS-006,Ref #,DAE-RS-006,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,653,DAE-RS-005,Ref #,DAE-RS-005,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,673,DAE-RS-007,Ref #,DAE-RS-007,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,702,DAE-RS-010,Ref #,DAE-RS-010,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,703,DAE-RS-009,Ref #,DAE-RS-009,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,707,DAE-RS-011,Ref #,DAE-RS-011,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,719,DAE-RS-013,Ref #,DAE-RS-013,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,720,DAE-RS-012,Ref #,DAE-RS-012,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,741,DAE-RS-014,Ref #,DAE-RS-014,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,761,DAE-RS-015,Ref #,DAE-RS-015,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V09,advisory,readiness.csv,799,MLY-RS-004,Ref #,MLY-RS-004,Ref # prefix does not match the ISO3 of the country
+2026-12-06,V12,advisory,project.csv,200,SAP003,FA Financing,2320388,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,14,BRB,RP Financing $,1417090,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,39,PRK,RP Financing $,752090,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,102,NIU,RP Financing $,1339759,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,113,KOR,RP Financing $,50000,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,118,WSM,RP Financing $,1034409,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,130,SSD,RP Financing $,600176,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,country.csv,12,BHR,FA Financing $,2320388,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,20,SLV-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,30,PHL-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,35,KEN-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,37,SWZ-RS-001,Financing,968.26,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,54,MUS-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,72,BRB-RS-001,Financing,56,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,85,CHL-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,93,PwC,Financing,32998.88,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,94,PwC,Financing,34573.32,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,115,PwC,Financing,30209,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,116,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,117,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,120,ARG-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,132,ESS Gender Roster,Financing,24608,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,137,PwC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,161,KNA-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,183,PWC,Financing,33915,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,213,YEM-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,257,PwC,Financing,34409,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,345,HND-RS-005,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,370,MMR-RS-005,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,409,PwC,Financing,27915,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,410,PwC,Financing,34409,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,429,SLE-RS-001,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,445,MMR-RS-007,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,452,PwC,Financing,33307,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,461,PwC,Financing,33415,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,489,MLY-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,520,VNM-RS-003,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,557,AZE-RS-004,Financing,1,outlier on log scale (robust z > 3.5); review
+2026-12-06,V12,advisory,readiness.csv,710,AFR-RS-007,Financing,27834.59,outlier on log scale (robust z > 3.5); review
+2026-12-06,V16,advisory,readiness.csv,8,PwC,(row),,row is identical to another row in every column
+2026-12-06,V16,advisory,readiness.csv,10,PwC,(row),,row is identical to another row in every column
+2026-12-06,V16,advisory,readiness.csv,11,PwC,(row),,row is identical to another row in every column
+2026-12-06,V16,advisory,readiness.csv,12,PwC,(row),,row is identical to another row in every column
+2026-12-06,V16,advisory,readiness.csv,39,PwC,(row),,row is identical to another row in every column
+2026-12-06,V16,advisory,readiness.csv,40,PwC,(row),,row is identical to another row in every column
