@@ -381,12 +381,16 @@ MASTER = FileModel(
     ),
 )
 
+# Create registry of all GCF export file data models
 REGISTRY = (
     PROJECT,
     COUNTRY,
     READINESS,
     ENTITY,
-)  # the GCF exports the rules validate
-REFERENCE = (MASTER,)  # reference files the rules read
-ALL_MODELS = REGISTRY + REFERENCE  # everything the data dictionary documents
+)
+# Master country reference file
+REFERENCE = (MASTER,)
+# All data models
+ALL_MODELS = REGISTRY + REFERENCE
+# Hash map of all registry files, keyed by file name
 FILES_BY_NAME = {f.file_name: f for f in REGISTRY}
