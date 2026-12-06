@@ -1,10 +1,3 @@
-"""The file registry: one FileModel per CSV export, one Column per field.
-
-This is the single source of truth for column metadata. The checks read it (which columns are
-numeric, dates, flags, controlled lists, country names, optional) and the data dictionary
-(docs/data_dictionary.csv) is generated from it by ``python -m src.data_dictionary``.
-"""
-
 from src.data_model.column import Column, CountryNames, Kind
 from src.data_model.file_model import FileModel
 
@@ -18,33 +11,15 @@ SINGLE = CountryNames.SINGLE
 MULTIPLE = CountryNames.MULTIPLE
 
 PUBLIC_PRIVATE = ("Private", "Public")
-MODALITIES = ("PAP", "SAP")
-THEMES = ("Cross-cutting", "Mitigation", "Adaptation")
-PROJECT_SIZES = ("Micro", "Small", "Medium", "Large")
-ESS_CATEGORIES = (
-    "Category A",
-    "Category B",
-    "Category C",
-    "Intermediation 1",
-    "Intermediation 2",
-    "Intermediation 3",
-)
-REGION_ACRONYMS = (
-    "AFR",
-    "LAC",
-    "APAC",
-    "ECM",
-    "LAC, LAC",
-    "APAC, AP",
-    "AFR, AF",
-)
+
 
 COUNTRY = FileModel(
     file_name="country.csv",
     key="ISO3",
     description=(
-        "One row per country, with its GCF region, SIDS and LDC flags, and the number and "
-        "financing of its readiness (RP) and funded-activity (FA) records."
+        "One row per country, with its GCF region, SIDS and LDC flags, and "
+        "the count and amount of its readiness (RP) and funded-activity (FA) "
+        "records."
     ),
     columns=(
         Column(
@@ -54,8 +29,10 @@ COUNTRY = FileModel(
         ),
         Column(
             "Country Name",
-            description="Country name as used in the GCF exports. Projects and Readiness refer "
-            "to countries by this name; rule V03 resolves it to the ISO3.",
+            description="Country name as used in the GCF exports. It is also "
+            "the authority for GCF's own spellings: names the master cannot "
+            "match (for example Naoero and Vatican City) resolve through this "
+            "column.",
         ),
         Column(
             "Region",
@@ -71,7 +48,7 @@ COUNTRY = FileModel(
         Column(
             "SIDS",
             BOOLEAN,
-            description="TRUE if the country is a Small Island Developing State.",
+            description="True if the country is a Small Island Developing State.",
         ),
         Column(
             "LDCs",
@@ -81,27 +58,29 @@ COUNTRY = FileModel(
         Column(
             "# RP",
             COUNT,
-            description="Number of readiness (RP) activities listing the country; a regional activity "
-            "counts once for each country it lists. Reconciled to the readiness table "
-            "by readiness_reconciliation.",
+            description="Number of readiness (RP) activities listing the "
+            "country; a regional activity counts once for each country it "
+            "lists. Reconciled to the readiness table by readiness_reconciliation.",
         ),
         Column(
             "# FA",
             COUNT,
-            description="Number of funded activities (FA) listing the country. Reconciled to the "
-            "projects table by country_reconciliation.",
+            description="Number of funded activities (FA) listing the country. "
+            "Reconciled to the projects table by country_reconciliation.",
         ),
         Column(
             "RP Financing $",
             AMOUNT,
-            description="Readiness financing attributed to the country, in USD. How a regional "
-            "activity's financing is split across its countries is not documented here.",
+            description="Readiness financing attributed to the country, in USD. "
+            "How a regional activity's financing is split across its countries "
+            "is not documented.",
         ),
         Column(
             "FA Financing $",
             AMOUNT,
-            description="Funded-activity financing attributed to the country, in USD. How a "
-            "multi-country project is split across its countries is not documented here.",
+            description="Funded-activity financing attributed to the country, "
+            "in USD. How a multi-country project is split across its countries "
+            "is not documented.",
         ),
     ),
 )
@@ -201,7 +180,7 @@ PROJECT = FileModel(
         Column(
             "Modality",
             description="Approval modality: PAP or SAP.",
-            allowed_values=MODALITIES,
+            allowed_values=("PAP", "SAP"),
         ),
         Column(
             "Project Name", description="Title of the project or programme."
@@ -229,18 +208,25 @@ PROJECT = FileModel(
         Column(
             "Theme",
             description="Result-area theme: Adaptation, Mitigation or Cross-cutting.",
-            allowed_values=THEMES,
+            allowed_values=("Cross-cutting", "Mitigation", "Adaptation"),
         ),
         Column(
             "Project Size",
             description="Project size category: Micro, Small, Medium or Large.",
-            allowed_values=PROJECT_SIZES,
+            allowed_values=("Micro", "Small", "Medium", "Large"),
         ),
         Column(
             "ESS Category",
             description="Environmental and social safeguards category: Category A, B or C, or "
             "Intermediation 1, 2 or 3.",
-            allowed_values=ESS_CATEGORIES,
+            allowed_values=(
+                "Category A",
+                "Category B",
+                "Category C",
+                "Intermediation 1",
+                "Intermediation 2",
+                "Intermediation 3",
+            ),
         ),
         Column(
             "FA Financing",
@@ -284,7 +270,15 @@ READINESS = FileModel(
         ),
         Column(
             "Region",
-            allowed_values=REGION_ACRONYMS,
+            allowed_values=(
+                "AFR",
+                "LAC",
+                "APAC",
+                "ECM",
+                "LAC, LAC",
+                "APAC, AP",
+                "AFR, AF",
+            ),
             description="Region code: AFR, LAC, APAC or ECM. The malformed variants 'LAC, LAC', "
             "'APAC, AP' and 'AFR, AF' occur in the export and are accepted. Rule V10 "
             "checks that each code maps to one region in the country table.",
