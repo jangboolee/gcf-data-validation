@@ -15,26 +15,71 @@ Tables = dict[str, pd.DataFrame]
 VIOLATION_COLS = ["table", "row", "key", "field", "value", "message"]
 
 
-def table(t: Tables, model: FileModel) -> pd.DataFrame:
+def get_table(t: Tables, model: FileModel) -> pd.DataFrame:
+    """Helper to retrieve the dataframe of the corresponding FileModel data
+    model.
+
+    Args:
+        t (Tables): Dictionary of all tables, keyed by their filename.
+        model (FileModel): The FileModel data model to get the table for.
+
+    Returns:
+        pd.DataFrame: A DataFrame of the FileModel's data.
+    """
+
     return t[model.file_name]
 
 
-def empty() -> pd.DataFrame:
+def get_empty_df() -> pd.DataFrame:
+    """Helper to create an empty base dataframe of a violation results
+    dataframe.
+
+    Returns:
+        pd.DataFrame: Empty base violation result dataframe.
+    """
     return pd.DataFrame(columns=VIOLATION_COLS)
 
 
-def concat(frames: list[pd.DataFrame]) -> pd.DataFrame:
-    frames = [f for f in frames if len(f)]
-    return pd.concat(frames, ignore_index=True) if frames else empty()
+def concat_violations(frames: list[pd.DataFrame]) -> pd.DataFrame:
+    """Helper to concatenate all violation results into a single dataframe.
+
+    Args:
+        frames (list[pd.DataFrame]): All violation results.
+
+    Returns:
+        pd.DataFrame: Conctenated single dataframe.
+    """
+
+    dfs = [df for df in frames if len(df)]
+    return pd.concat(dfs, ignore_index=True) if dfs else get_empty_df()
 
 
-def sheet_rows(index) -> list[int]:
-    """DataFrame index (0..n-1) -> spreadsheet row numbers: the header is row 1, the first record row 2."""
+def get_row_nums(index: pd.RangeIndex) -> list[int]:
+    """Return a list of integers, corresponding to the row numbers of the
+    indexed dataframe.
+
+    Args:
+        index (pd.RangeIndex): Index of a dataframe.
+
+    Returns:
+        list[int]: The row numbers of the dataframe, starting from 2 to skip
+            the header row.
+    """
+
     return [int(i) + 2 for i in index]
 
 
-def record_labels(df: pd.DataFrame, model: FileModel) -> pd.Series:
-    """The primary key of each record, or its reference column, or None."""
+def get_labels(df: pd.DataFrame, model: FileModel) -> pd.Series:
+    """Return a Series of the dataframe's primary key or reference column, or
+    a series of None values if the dataframe has neither.
+
+    Args:
+        df (pd.DataFrame): The dataframe to extract labels for.
+        model (FileModel): FileModel of the file to extract labels for.
+
+    Returns:
+        pd.Series: A series of the dataframe's primary key or reference column.
+    """
     column = model.record_column
     return (
         df[column]
@@ -43,34 +88,45 @@ def record_labels(df: pd.DataFrame, model: FileModel) -> pd.Series:
     )
 
 
-def frame(table_name, rows, keys, field, values, message) -> pd.DataFrame:
+def create_violations_df(
+    df: pd.DataFrame,
+    mask: pd.Series,
+    model: FileModel,
+    field: str,
+    message: str,
+) -> pd.DataFrame:
+    """Create a separate dataframe of the rows that violate a data validation
+    rule.
+
+    Args:
+        df (pd.DataFrame): The complete, original dataframe.
+        mask (pd.Series): A mask indicating the records violating a data
+            validation rule.
+        model (FileModel): A FileModel of the table with the violations.
+        field (str): The field being checked for the violations.
+        message (str): Description of the rule violation.
+
+    Returns:
+        pd.DataFrame: A dataframe of the rows violating a data validation rule.
+    """
+
+    mask = pd.Series(mask, index=df.index).fillna(False).astype(bool)
+    bad = df.loc[mask]
+    values = bad[field] if field in bad else [None] * len(bad)
+
+    rows = get_row_nums(bad.index)
     n = len(rows)
+
     return pd.DataFrame(
         {
-            "table": [table_name] * n,
-            "row": list(rows),
-            "key": list(keys),
-            "field": [field] * n,
+            "table": [model.file_name] * n,
+            "row": rows,
+            "key": get_labels(df=bad, model=model),
+            "field": field,
             "value": list(values),
             "message": [message] * n,
         },
         columns=VIOLATION_COLS,
-    )
-
-
-def violations(
-    df: pd.DataFrame, mask, model: FileModel, field: str, message: str
-) -> pd.DataFrame:
-    mask = pd.Series(mask, index=df.index).fillna(False).astype(bool)
-    bad = df.loc[mask]
-    values = bad[field] if field in bad else [None] * len(bad)
-    return frame(
-        model.file_name,
-        sheet_rows(bad.index),
-        record_labels(bad, model),
-        field,
-        values,
-        message,
     )
 
 
@@ -97,7 +153,7 @@ def split_countries(cell) -> list[str]:
 def readiness_iso(t: Tables) -> pd.Series:
     """ISO3 of each readiness row's country (NaN where it does not resolve; a regional activity that
     lists several countries has no single one)."""
-    return table(t, READINESS)["Country"].map(country_resolver(t))
+    return get_table(t, READINESS)["Country"].map(country_resolver(t))
 
 
 def listed_names(cell, column: Column) -> list[str]:
@@ -133,10 +189,10 @@ def country_mentions(t: Tables, models: Iterable[FileModel]) -> pd.DataFrame:
     resolve = country_resolver(t)
     rows = []
     for m in models:
-        df = table(t, m)
+        df = get_table(t, m)
         for col in m.country_name_columns:
             for row, label, cell in zip(
-                sheet_rows(df.index), record_labels(df, m), df[col.name]
+                get_row_nums(df.index), get_labels(df, m), df[col.name]
             ):
                 rows += [
                     (
@@ -216,7 +272,7 @@ def master_lookup(t: Tables) -> dict[str, str]:
         if key is not None and lookup.setdefault(key, iso3) != iso3:
             conflicts.append(f"{name!r}: {lookup[key]} and {iso3}")
 
-    m = table(t, MASTER)
+    m = get_table(t, MASTER)
     for iso3, *names in zip(
         m[MASTER.key], m["Country Name"], m["Official Name"], m["Common Name"]
     ):
@@ -224,7 +280,7 @@ def master_lookup(t: Tables) -> dict[str, str]:
             if pd.notna(name):
                 for variant in _name_variants(name):
                     add(variant, iso3)
-    c = table(t, COUNTRY)
+    c = get_table(t, COUNTRY)
     for name, iso3 in zip(c["Country Name"], c[COUNTRY.key]):
         add(name, iso3)
     if conflicts:
