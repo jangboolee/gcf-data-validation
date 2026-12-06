@@ -18,7 +18,7 @@ class Kind(Enum):
 
 class CountryNames(Enum):
     """Enum class of the type of country names a country name column can be:
-    1. None: Not a country name column (default)
+    1. None: Not checked as a country name column (default).
     2. Single: One country name per cell.
     3. Multiple: Multiple comma-separated country names per cell.
     """
@@ -67,6 +67,9 @@ class Column:
         country_names (CountryNames, optional): For text columns holding
             country names, one or several per cell, using the CountryNames
             enum. Defaults to CountryNames.None.
+        in_country_table (bool, optional): For columns with country name(s),
+            indicates if the column needs to be resolved to the countries in
+            the country table.
         allowed_values (tuple[str, ...]): The closed tuple of values allowed in
             a text column. Defaults to ().
         pattern (str | None, optional): Regular expression the whole cell must
