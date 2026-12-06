@@ -181,7 +181,7 @@ PROJECT = FileModel(
         Column(
             name="Ref #",
             pattern=r"[A-Z]{2,3}\d{3}",
-            description="Funding proposal reference, 'FP' plus a sequence number (FP005). Primary key.",
+            description="Funding proposal reference key. Primary key.",
         ),
         Column(
             "Modality",
@@ -193,18 +193,20 @@ PROJECT = FileModel(
         ),
         Column(
             "Entity",
-            description="Code of the accredited entity that submitted it. Must exist in Entities.Entity.",
+            description="Code of the accredited entity that submitted it. "
+            "Must exist in Entities.Entity.",
         ),
         Column(
             "Countries",
             country_names=MULTIPLE,
-            description="Countries of the project, as comma-separated country names. Each name "
-            "must resolve to an ISO3 in the country table.",
             in_country_table=True,
+            description="Countries of the project, as comma-separated country "
+            "names. Each name must resolve to an ISO3 in the country table.",
         ),
         Column(
             "BM",
-            description="Board meeting (B.nn) at which the project was approved.",
+            pattern=BM_PATTERN,
+            description="Board meeting at which the project was approved.",
         ),
         Column(
             "Sector",
@@ -213,18 +215,16 @@ PROJECT = FileModel(
         ),
         Column(
             "Theme",
-            description="Result-area theme: Adaptation, Mitigation or Cross-cutting.",
+            description="Theme of the project's result area.",
             allowed_values=("Cross-cutting", "Mitigation", "Adaptation"),
         ),
         Column(
             "Project Size",
-            description="Project size category: Micro, Small, Medium or Large.",
+            description="Project size category.",
             allowed_values=("Micro", "Small", "Medium", "Large"),
         ),
         Column(
             "ESS Category",
-            description="Environmental and social safeguards category: Category A, B or C, or "
-            "Intermediation 1, 2 or 3.",
             allowed_values=(
                 "Category A",
                 "Category B",
@@ -233,6 +233,7 @@ PROJECT = FileModel(
                 "Intermediation 2",
                 "Intermediation 3",
             ),
+            description="Environmental and social safeguards category.",
         ),
         Column(
             "FA Financing",
@@ -250,29 +251,36 @@ READINESS = FileModel(
     columns=(
         Column(
             "Ref #",
-            description="Readiness reference",
             optional=True,
+            description="Readiness reference",
         ),
         Column(
             "Activity",
-            description="Type of readiness activity.",
             optional=True,
+            allowed_values=(
+                "Adaptation Planning",
+                "Strategic Framework (SF)",
+                "Support for direct access entities (ES)",
+                "NDA Strengthening, including country programming (SP, NDA, CP)",
+            ),
+            description="Type of readiness activity.",
         ),
         Column(
             "Project Title", description="Title of the readiness activity."
         ),
         Column(
             "Country",
+            optional=True,
             country_names=MULTIPLE,
-            description="Countries of the activity, as comma-separated country names: a regional "
-            "activity lists several. Each name must resolve to an ISO3 in the country "
-            "table.",
+            description="Countries of the activity, as comma-separated country "
+            "names: a regional activity lists several. Each name must resolve "
+            "to an ISO3 in the country table.",
             in_country_table=True,
         ),
         Column(
             "Delivery Partner",
-            description="Organisation delivering the activity, as a code.",
             optional=True,
+            description="Organisation delivering the activity, as a code.",
         ),
         Column(
             "Region",
@@ -285,21 +293,21 @@ READINESS = FileModel(
                 "APAC, AP",
                 "AFR, AF",
             ),
-            description="Region code: AFR, LAC, APAC or ECM. The malformed variants 'LAC, LAC', "
-            "'APAC, AP' and 'AFR, AF' occur in the export and are accepted. Rule V10 "
+            description="Region code: AFR, LAC, APAC or ECM. Can contain "
+            "multiple region codes as a comma-separated value. Rule V10 "
             "checks that each code maps to one region in the country table.",
         ),
         Column(
             "SIDS",
             BOOLEAN,
-            description="TRUE if the country is a Small Island Developing State. Rule V08 compares "
-            "it with the country table.",
+            description="TRUE if the country is a Small Island Developing "
+            "State. Rule V08 compares it with the country table.",
         ),
         Column(
             "LDCs",
             BOOLEAN,
-            description="TRUE if the country is a Least Developed Country. Rule V08 compares it "
-            "with the country table.",
+            description="TRUE if the country is a Least Developed Country. "
+            "Rule V08 compares it with the country table.",
         ),
         Column(
             "NAP",
@@ -321,7 +329,7 @@ READINESS = FileModel(
             "Approved Date",
             DATE,
             date_format="%b %d, %Y",
-            description="Date the activity was approved, for example May 1, 2015. Must not be in the future.",
+            description="Date the activity was approved. Must not be in the future.",
         ),
         Column(
             "Financing",
@@ -331,13 +339,13 @@ READINESS = FileModel(
     ),
 )
 
-# Reference data: not a GCF export. Read from reference/ (see src/loader.py), versioned with the code.
 MASTER = FileModel(
     file_name="iso3166_countries.csv",
     key="ISO3",
     description=(
-        "Master list of the countries and territories of ISO 3166-1. Used to resolve country names "
-        "and to tell GCF recipients, entity host countries and unaffiliated countries apart."
+        "Master list of the countries and territories of ISO 3166-1. Used to "
+        "resolve country names and to classify each country's role within GCF: "
+        "recipients, entity host countries, both, or unaffiliated."
     ),
     columns=(
         Column(
